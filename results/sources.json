@@ -1,0 +1,594 @@
+{
+ "facts-01": [
+  {
+   "key": "work_mem",
+   "page": 628,
+   "end": 628
+  }
+ ],
+ "facts-02": [
+  {
+   "key": "max_connections",
+   "page": 619,
+   "end": 619
+  }
+ ],
+ "facts-03": [
+  {
+   "key": "port",
+   "page": 619,
+   "end": 619
+  }
+ ],
+ "facts-04": [
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "facts-05": [
+  {
+   "key": "checkpoint_timeout",
+   "page": 642,
+   "end": 642
+  }
+ ],
+ "facts-06": [
+  {
+   "key": "random_page_cost",
+   "page": 660,
+   "end": 661
+  }
+ ],
+ "facts-07": [
+  {
+   "key": "default_statistics_target",
+   "page": 663,
+   "end": 663
+  }
+ ],
+ "facts-08": [
+  {
+   "key": "maintenance_work_mem",
+   "page": 629,
+   "end": 629
+  }
+ ],
+ "facts-09": [
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  }
+ ],
+ "facts-10": [
+  {
+   "key": "wal_level",
+   "page": 637,
+   "end": 637
+  }
+ ],
+ "facts-11": [
+  {
+   "key": "log_min_duration_statement",
+   "page": 669,
+   "end": 669
+  }
+ ],
+ "facts-12": [
+  {
+   "key": "autovacuum_vacuum_scale_factor",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "pairs-01": [
+  {
+   "key": "work_mem",
+   "page": 628,
+   "end": 628
+  },
+  {
+   "key": "maintenance_work_mem",
+   "page": 629,
+   "end": 629
+  }
+ ],
+ "pairs-02": [
+  {
+   "key": "max_connections",
+   "page": 619,
+   "end": 619
+  },
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  }
+ ],
+ "pairs-03": [
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  },
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  }
+ ],
+ "pairs-04": [
+  {
+   "key": "seq_page_cost",
+   "page": 660,
+   "end": 660
+  },
+  {
+   "key": "random_page_cost",
+   "page": 660,
+   "end": 661
+  }
+ ],
+ "pairs-05": [
+  {
+   "key": "max_parallel_workers_per_gather",
+   "page": 635,
+   "end": 636
+  },
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  }
+ ],
+ "pairs-06": [
+  {
+   "key": "autovacuum_naptime",
+   "page": 683,
+   "end": 683
+  },
+  {
+   "key": "checkpoint_timeout",
+   "page": 642,
+   "end": 642
+  }
+ ],
+ "pairs-07": [
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  },
+  {
+   "key": "max_connections",
+   "page": 619,
+   "end": 619
+  }
+ ],
+ "pairs-08": [
+  {
+   "key": "default_statistics_target",
+   "page": 663,
+   "end": 663
+  },
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "pairs-09": [
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  },
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  }
+ ],
+ "pairs-10": [
+  {
+   "key": "max_parallel_workers_per_gather",
+   "page": 635,
+   "end": 636
+  },
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "pairs-11": [
+  {
+   "key": "max_connections",
+   "page": 619,
+   "end": 619
+  },
+  {
+   "key": "max_parallel_workers_per_gather",
+   "page": 635,
+   "end": 636
+  }
+ ],
+ "pairs-12": [
+  {
+   "key": "default_statistics_target",
+   "page": 663,
+   "end": 663
+  },
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  }
+ ],
+ "refusal-01": [
+  {
+   "key": "wal_compression",
+   "page": 640,
+   "end": 640
+  }
+ ],
+ "refusal-02": [],
+ "refusal-03": [],
+ "refusal-04": [
+  {
+   "key": "log_lock_waits",
+   "page": 676,
+   "end": 676
+  }
+ ],
+ "refusal-05": [],
+ "refusal-06": [
+  {
+   "key": "enable_hashjoin",
+   "page": 658,
+   "end": 658
+  }
+ ],
+ "refusal-07": [],
+ "refusal-08": [
+  {
+   "key": "enable_seqscan",
+   "page": 659,
+   "end": 659
+  }
+ ],
+ "refusal-09": [
+  {
+   "key": "track_io_timing",
+   "page": 681,
+   "end": 681
+  }
+ ],
+ "refusal-10": [],
+ "refusal-11": [
+  {
+   "key": "archive_mode",
+   "page": 643,
+   "end": 643
+  }
+ ],
+ "refusal-12": [],
+ "search-01": [
+  {
+   "key": "11.7",
+   "page": 454,
+   "end": 454
+  }
+ ],
+ "search-02": [
+  {
+   "key": "11.8",
+   "page": 455,
+   "end": 455
+  }
+ ],
+ "search-03": [
+  {
+   "key": "14.1",
+   "page": 521,
+   "end": 521
+  }
+ ],
+ "search-04": [
+  {
+   "key": "14.2",
+   "page": 534,
+   "end": 534
+  }
+ ],
+ "search-05": [
+  {
+   "key": "19.4",
+   "page": 626,
+   "end": 626
+  }
+ ],
+ "search-06": [
+  {
+   "key": "19.10",
+   "page": 682,
+   "end": 682
+  }
+ ],
+ "search-07": [
+  {
+   "key": "20.1",
+   "page": 711,
+   "end": 711
+  }
+ ],
+ "search-08": [
+  {
+   "key": "25.3",
+   "page": 789,
+   "end": 789
+  }
+ ],
+ "search-09": [
+  {
+   "key": "26.4",
+   "page": 816,
+   "end": 816
+  }
+ ],
+ "search-10": [
+  {
+   "key": "27.3",
+   "page": 870,
+   "end": 870
+  }
+ ],
+ "search-11": [
+  {
+   "key": "29.4",
+   "page": 910,
+   "end": 910
+  }
+ ],
+ "search-12": [
+  {
+   "key": "30.2",
+   "page": 926,
+   "end": 926
+  }
+ ],
+ "tools-01": [
+  {
+   "key": "pg_dump",
+   "page": 2100,
+   "end": 2100
+  }
+ ],
+ "tools-02": [
+  {
+   "key": "pg_dumpall",
+   "page": 2116,
+   "end": 2116
+  }
+ ],
+ "tools-03": [
+  {
+   "key": "pg_restore",
+   "page": 2135,
+   "end": 2135
+  }
+ ],
+ "tools-04": [
+  {
+   "key": "pg_isready",
+   "page": 2124,
+   "end": 2124
+  }
+ ],
+ "tools-05": [
+  {
+   "key": "pg_basebackup",
+   "page": 2060,
+   "end": 2060
+  }
+ ],
+ "tools-06": [
+  {
+   "key": "pg_verifybackup",
+   "page": 2146,
+   "end": 2146
+  }
+ ],
+ "tools-07": [
+  {
+   "key": "pgbench",
+   "page": 2070,
+   "end": 2070
+  }
+ ],
+ "tools-08": [
+  {
+   "key": "pg_rewind",
+   "page": 2228,
+   "end": 2228
+  }
+ ],
+ "tools-09": [
+  {
+   "key": "initdb",
+   "page": 2203,
+   "end": 2203
+  }
+ ],
+ "tools-10": [
+  {
+   "key": "pg_checksums",
+   "page": 2210,
+   "end": 2210
+  }
+ ],
+ "tools-11": [
+  {
+   "key": "reindexdb",
+   "page": 2194,
+   "end": 2194
+  }
+ ],
+ "tools-12": [
+  {
+   "key": "pg_combinebackup",
+   "page": 2094,
+   "end": 2094
+  }
+ ],
+ "facts-13": [
+  {
+   "key": "max_parallel_workers_per_gather",
+   "page": 635,
+   "end": 636
+  }
+ ],
+ "facts-14": [
+  {
+   "key": "seq_page_cost",
+   "page": 660,
+   "end": 660
+  }
+ ],
+ "facts-15": [
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  }
+ ],
+ "facts-16": [
+  {
+   "key": "autovacuum_naptime",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "pairs-13": [
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  },
+  {
+   "key": "max_connections",
+   "page": 619,
+   "end": 619
+  }
+ ],
+ "pairs-14": [
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  },
+  {
+   "key": "max_parallel_workers_per_gather",
+   "page": 635,
+   "end": 636
+  }
+ ],
+ "pairs-15": [
+  {
+   "key": "max_worker_processes",
+   "page": 635,
+   "end": 635
+  },
+  {
+   "key": "autovacuum_max_workers",
+   "page": 683,
+   "end": 683
+  }
+ ],
+ "pairs-16": [
+  {
+   "key": "max_wal_senders",
+   "page": 649,
+   "end": 649
+  },
+  {
+   "key": "default_statistics_target",
+   "page": 663,
+   "end": 663
+  }
+ ],
+ "refusal-13": [],
+ "refusal-14": [
+  {
+   "key": "jit",
+   "page": 664,
+   "end": 664
+  }
+ ],
+ "refusal-15": [
+  {
+   "key": "log_connections",
+   "page": 672,
+   "end": 673
+  }
+ ],
+ "refusal-16": [],
+ "search-13": [
+  {
+   "key": "11.3",
+   "page": 451,
+   "end": 451
+  }
+ ],
+ "search-14": [
+  {
+   "key": "15.3",
+   "page": 547,
+   "end": 547
+  }
+ ],
+ "search-15": [
+  {
+   "key": "24.2",
+   "page": 782,
+   "end": 782
+  }
+ ],
+ "search-16": [
+  {
+   "key": "28.4",
+   "page": 895,
+   "end": 895
+  }
+ ],
+ "tools-13": [
+  {
+   "key": "pg_upgrade",
+   "page": 2237,
+   "end": 2237
+  }
+ ],
+ "tools-14": [
+  {
+   "key": "pg_controldata",
+   "page": 2212,
+   "end": 2212
+  }
+ ],
+ "tools-15": [
+  {
+   "key": "pg_waldump",
+   "page": 2247,
+   "end": 2247
+  }
+ ],
+ "tools-16": [
+  {
+   "key": "vacuumdb",
+   "page": 2197,
+   "end": 2197
+  }
+ ]
+}

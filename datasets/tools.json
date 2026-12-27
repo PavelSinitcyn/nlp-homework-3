@@ -1,0 +1,242 @@
+[
+  {
+    "id": "tools-01",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет выгрузить одну базу в архив формата custom?",
+    "options": [
+      "pg_checksums",
+      "pg_isready",
+      "pg_rewind",
+      "pg_dump"
+    ],
+    "answer": "pg_dump",
+    "refs": [
+      "pg_dump"
+    ]
+  },
+  {
+    "id": "tools-02",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет выгрузить все базы, роли и табличные пространства в SQL?",
+    "options": [
+      "pg_checksums",
+      "pg_combinebackup",
+      "pg_basebackup",
+      "pg_dumpall"
+    ],
+    "answer": "pg_dumpall",
+    "refs": [
+      "pg_dumpall"
+    ]
+  },
+  {
+    "id": "tools-03",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет восстановить базу из архива pg_dump формата custom?",
+    "options": [
+      "pg_dump",
+      "vacuumdb",
+      "pg_restore",
+      "pg_upgrade"
+    ],
+    "answer": "pg_restore",
+    "refs": [
+      "pg_restore"
+    ]
+  },
+  {
+    "id": "tools-04",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет проверить готовность сервера принимать соединения?",
+    "options": [
+      "pg_restore",
+      "pg_dumpall",
+      "pg_upgrade",
+      "pg_isready"
+    ],
+    "answer": "pg_isready",
+    "refs": [
+      "pg_isready"
+    ]
+  },
+  {
+    "id": "tools-05",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет создать базовую резервную копию работающего кластера?",
+    "options": [
+      "pg_basebackup",
+      "pg_isready",
+      "pg_verifybackup",
+      "pg_dump"
+    ],
+    "answer": "pg_basebackup",
+    "refs": [
+      "pg_basebackup"
+    ]
+  },
+  {
+    "id": "tools-06",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет проверить резервную копию по манифесту?",
+    "options": [
+      "pg_basebackup",
+      "pg_verifybackup",
+      "pg_restore",
+      "pg_rewind"
+    ],
+    "answer": "pg_verifybackup",
+    "refs": [
+      "pg_verifybackup"
+    ]
+  },
+  {
+    "id": "tools-07",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет выполнить нагрузочное тестирование транзакций?",
+    "options": [
+      "pgbench",
+      "reindexdb",
+      "pg_checksums",
+      "pg_dumpall"
+    ],
+    "answer": "pgbench",
+    "refs": [
+      "pgbench"
+    ]
+  },
+  {
+    "id": "tools-08",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет синхронизировать разошедшиеся копии кластера после смены ведущего узла?",
+    "options": [
+      "reindexdb",
+      "pg_verifybackup",
+      "initdb",
+      "pg_rewind"
+    ],
+    "answer": "pg_rewind",
+    "refs": [
+      "pg_rewind"
+    ]
+  },
+  {
+    "id": "tools-09",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет инициализировать новый кластер баз данных?",
+    "options": [
+      "initdb",
+      "pg_rewind",
+      "pg_verifybackup",
+      "pg_restore"
+    ],
+    "answer": "initdb",
+    "refs": [
+      "initdb"
+    ]
+  },
+  {
+    "id": "tools-10",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет проверить, включить или отключить контрольные суммы данных в кластере?",
+    "options": [
+      "pg_checksums",
+      "pg_dump",
+      "vacuumdb",
+      "pg_upgrade"
+    ],
+    "answer": "pg_checksums",
+    "refs": [
+      "pg_checksums"
+    ]
+  },
+  {
+    "id": "tools-11",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет переиндексировать базы из командной строки?",
+    "options": [
+      "reindexdb",
+      "pg_verifybackup",
+      "pg_basebackup",
+      "pg_checksums"
+    ],
+    "answer": "reindexdb",
+    "refs": [
+      "reindexdb"
+    ]
+  },
+  {
+    "id": "tools-12",
+    "split": "test",
+    "question": "Какая утилита PostgreSQL позволяет объединить цепочку инкрементальных копий в полную?",
+    "options": [
+      "initdb",
+      "reindexdb",
+      "pg_controldata",
+      "pg_combinebackup"
+    ],
+    "answer": "pg_combinebackup",
+    "refs": [
+      "pg_combinebackup"
+    ]
+  },
+  {
+    "id": "tools-13",
+    "split": "dev",
+    "question": "Какая утилита PostgreSQL позволяет перенести кластер на новую основную версию PostgreSQL?",
+    "options": [
+      "pg_upgrade",
+      "reindexdb",
+      "pg_restore",
+      "initdb"
+    ],
+    "answer": "pg_upgrade",
+    "refs": [
+      "pg_upgrade"
+    ]
+  },
+  {
+    "id": "tools-14",
+    "split": "dev",
+    "question": "Какая утилита PostgreSQL позволяет вывести содержимое управляющего файла кластера?",
+    "options": [
+      "pg_combinebackup",
+      "pg_controldata",
+      "pg_isready",
+      "pg_rewind"
+    ],
+    "answer": "pg_controldata",
+    "refs": [
+      "pg_controldata"
+    ]
+  },
+  {
+    "id": "tools-15",
+    "split": "dev",
+    "question": "Какая утилита PostgreSQL позволяет прочитать WAL в понятном человеку виде?",
+    "options": [
+      "pg_waldump",
+      "pgbench",
+      "pg_checksums",
+      "vacuumdb"
+    ],
+    "answer": "pg_waldump",
+    "refs": [
+      "pg_waldump"
+    ]
+  },
+  {
+    "id": "tools-16",
+    "split": "dev",
+    "question": "Какая утилита PostgreSQL позволяет очистить и проанализировать базы из командной строки?",
+    "options": [
+      "pg_verifybackup",
+      "pg_isready",
+      "vacuumdb",
+      "pg_waldump"
+    ],
+    "answer": "vacuumdb",
+    "refs": [
+      "vacuumdb"
+    ]
+  }
+]

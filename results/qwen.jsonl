@@ -1,0 +1,60 @@
+{"id": "facts-01", "prediction": "4MB", "seconds": 4.212}
+{"id": "facts-02", "prediction": "500", "seconds": 3.234}
+{"id": "facts-03", "prediction": "3306", "seconds": 3.785}
+{"id": "facts-04", "prediction": "4", "seconds": 2.968}
+{"id": "facts-05", "prediction": "15min", "seconds": 3.251}
+{"id": "facts-06", "prediction": "2.0", "seconds": 3.053}
+{"id": "facts-07", "prediction": "1000", "seconds": 2.811}
+{"id": "facts-08", "prediction": "128MB", "seconds": 2.929}
+{"id": "facts-09", "prediction": "8", "seconds": 3.383}
+{"id": "facts-10", "prediction": "replica", "seconds": 5.282}
+{"id": "facts-11", "prediction": "100", "seconds": 3.755}
+{"id": "facts-12", "prediction": "0.2", "seconds": 6.189}
+{"id": "pairs-01", "prediction": "8MB / 64MB", "seconds": 5.434}
+{"id": "pairs-02", "prediction": "100 / 10", "seconds": 3.637}
+{"id": "pairs-03", "prediction": "10 / 3", "seconds": 5.4}
+{"id": "pairs-04", "prediction": "1.0 / 2.0", "seconds": 4.205}
+{"id": "pairs-05", "prediction": "2 / 8", "seconds": 4.454}
+{"id": "pairs-06", "prediction": "5min / 1min", "seconds": 3.971}
+{"id": "pairs-07", "prediction": "10 / 50", "seconds": 3.258}
+{"id": "pairs-08", "prediction": "100 / 3", "seconds": 3.041}
+{"id": "pairs-09", "prediction": "10 / 8", "seconds": 4.82}
+{"id": "pairs-10", "prediction": "4 / 3", "seconds": 3.609}
+{"id": "pairs-11", "prediction": "2 / 100", "seconds": 3.136}
+{"id": "pairs-12", "prediction": "100 / 4", "seconds": 3.213}
+{"id": "refusal-01", "prediction": "сжатие образов страниц WAL", "seconds": 3.538}
+{"id": "refusal-02", "prediction": "сжатие образов страниц WAL", "seconds": 4.577}
+{"id": "refusal-03", "prediction": "Нет такого параметра", "seconds": 3.65}
+{"id": "refusal-04", "prediction": "журналирование долгих ожиданий блокировок", "seconds": 3.83}
+{"id": "refusal-05", "prediction": "планы с последовательным сканированием", "seconds": 5.054}
+{"id": "refusal-06", "prediction": "планы с хеш-соединением", "seconds": 3.242}
+{"id": "refusal-07", "prediction": "планы с последовательным сканированием", "seconds": 3.714}
+{"id": "refusal-08", "prediction": "планы с последовательным сканированием", "seconds": 3.789}
+{"id": "refusal-09", "prediction": "измерение времени операций ввода-вывода", "seconds": 3.945}
+{"id": "refusal-10", "prediction": "JIT-компиляция", "seconds": 2.846}
+{"id": "refusal-11", "prediction": "архивирование WAL", "seconds": 3.225}
+{"id": "refusal-12", "prediction": "Нет такого параметра", "seconds": 2.994}
+{"id": "search-01", "prediction": "11.6", "seconds": 4.196}
+{"id": "search-02", "prediction": "11.8", "seconds": 4.112}
+{"id": "search-03", "prediction": "14.4", "seconds": 3.282}
+{"id": "search-04", "prediction": "14.3", "seconds": 3.612}
+{"id": "search-05", "prediction": "19.3", "seconds": 5.396}
+{"id": "search-06", "prediction": "19.11", "seconds": 6.829}
+{"id": "search-07", "prediction": "21.1", "seconds": 3.822}
+{"id": "search-08", "prediction": "26.4", "seconds": 3.619}
+{"id": "search-09", "prediction": "26.4", "seconds": 3.655}
+{"id": "search-10", "prediction": "27.4", "seconds": 5.275}
+{"id": "search-11", "prediction": "29.5", "seconds": 4.946}
+{"id": "search-12", "prediction": "30.1", "seconds": 5.191}
+{"id": "tools-01", "prediction": "pg_dump", "seconds": 6.761}
+{"id": "tools-02", "prediction": "pg_dumpall", "seconds": 3.829}
+{"id": "tools-03", "prediction": "pg_restore", "seconds": 7.729}
+{"id": "tools-04", "prediction": "pg_isready", "seconds": 6.255}
+{"id": "tools-05", "prediction": "pg_basebackup", "seconds": 6.579}
+{"id": "tools-06", "prediction": "pg_verifybackup", "seconds": 4.968}
+{"id": "tools-07", "prediction": "pgbench", "seconds": 7.044}
+{"id": "tools-08", "prediction": "reindexdb", "seconds": 7.323}
+{"id": "tools-09", "prediction": "initdb", "seconds": 4.811}
+{"id": "tools-10", "prediction": "pg_checksums", "seconds": 5.689}
+{"id": "tools-11", "prediction": "reindexdb", "seconds": 7.093}
+{"id": "tools-12", "prediction": "pg_combinebackup", "seconds": 5.271}

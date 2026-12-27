@@ -1,0 +1,258 @@
+[
+  {
+    "id": "pairs-01",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для work_mem и maintenance_work_mem соответственно?",
+    "options": [
+      "64MB / 4MB",
+      "8MB / 64MB",
+      "4MB / 8MB",
+      "4MB / 64MB"
+    ],
+    "answer": "4MB / 64MB",
+    "refs": [
+      "work_mem",
+      "maintenance_work_mem"
+    ]
+  },
+  {
+    "id": "pairs-02",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_connections и max_worker_processes соответственно?",
+    "options": [
+      "10 / 8",
+      "100 / 10",
+      "8 / 100",
+      "100 / 8"
+    ],
+    "answer": "100 / 8",
+    "refs": [
+      "max_connections",
+      "max_worker_processes"
+    ]
+  },
+  {
+    "id": "pairs-03",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для autovacuum_max_workers и max_wal_senders соответственно?",
+    "options": [
+      "3 / 10",
+      "10 / 3",
+      "3 / 8",
+      "8 / 10"
+    ],
+    "answer": "3 / 10",
+    "refs": [
+      "autovacuum_max_workers",
+      "max_wal_senders"
+    ]
+  },
+  {
+    "id": "pairs-04",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для seq_page_cost и random_page_cost соответственно?",
+    "options": [
+      "2.0 / 4.0",
+      "1.0 / 2.0",
+      "1.0 / 4.0",
+      "4.0 / 1.0"
+    ],
+    "answer": "1.0 / 4.0",
+    "refs": [
+      "seq_page_cost",
+      "random_page_cost"
+    ]
+  },
+  {
+    "id": "pairs-05",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_parallel_workers_per_gather и max_worker_processes соответственно?",
+    "options": [
+      "4 / 8",
+      "2 / 8",
+      "2 / 4",
+      "8 / 2"
+    ],
+    "answer": "2 / 8",
+    "refs": [
+      "max_parallel_workers_per_gather",
+      "max_worker_processes"
+    ]
+  },
+  {
+    "id": "pairs-06",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для autovacuum_naptime и checkpoint_timeout соответственно?",
+    "options": [
+      "5min / 1min",
+      "1min / 10min",
+      "10min / 5min",
+      "1min / 5min"
+    ],
+    "answer": "1min / 5min",
+    "refs": [
+      "autovacuum_naptime",
+      "checkpoint_timeout"
+    ]
+  },
+  {
+    "id": "pairs-07",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_wal_senders и max_connections соответственно?",
+    "options": [
+      "10 / 50",
+      "10 / 100",
+      "100 / 10",
+      "50 / 100"
+    ],
+    "answer": "10 / 100",
+    "refs": [
+      "max_wal_senders",
+      "max_connections"
+    ]
+  },
+  {
+    "id": "pairs-08",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для default_statistics_target и autovacuum_max_workers соответственно?",
+    "options": [
+      "100 / 10",
+      "3 / 100",
+      "100 / 3",
+      "10 / 3"
+    ],
+    "answer": "100 / 3",
+    "refs": [
+      "default_statistics_target",
+      "autovacuum_max_workers"
+    ]
+  },
+  {
+    "id": "pairs-09",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_worker_processes и max_wal_senders соответственно?",
+    "options": [
+      "8 / 4",
+      "10 / 8",
+      "4 / 10",
+      "8 / 10"
+    ],
+    "answer": "8 / 10",
+    "refs": [
+      "max_worker_processes",
+      "max_wal_senders"
+    ]
+  },
+  {
+    "id": "pairs-10",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_parallel_workers_per_gather и autovacuum_max_workers соответственно?",
+    "options": [
+      "3 / 2",
+      "2 / 4",
+      "4 / 3",
+      "2 / 3"
+    ],
+    "answer": "2 / 3",
+    "refs": [
+      "max_parallel_workers_per_gather",
+      "autovacuum_max_workers"
+    ]
+  },
+  {
+    "id": "pairs-11",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для max_connections и max_parallel_workers_per_gather соответственно?",
+    "options": [
+      "4 / 2",
+      "2 / 100",
+      "100 / 2",
+      "100 / 4"
+    ],
+    "answer": "100 / 2",
+    "refs": [
+      "max_connections",
+      "max_parallel_workers_per_gather"
+    ]
+  },
+  {
+    "id": "pairs-12",
+    "split": "test",
+    "question": "Каковы типичные значения по умолчанию для default_statistics_target и max_worker_processes соответственно?",
+    "options": [
+      "100 / 8",
+      "4 / 8",
+      "100 / 4",
+      "8 / 100"
+    ],
+    "answer": "100 / 8",
+    "refs": [
+      "default_statistics_target",
+      "max_worker_processes"
+    ]
+  },
+  {
+    "id": "pairs-13",
+    "split": "dev",
+    "question": "Каковы типичные значения по умолчанию для autovacuum_max_workers и max_connections соответственно?",
+    "options": [
+      "100 / 3",
+      "50 / 100",
+      "3 / 100",
+      "3 / 50"
+    ],
+    "answer": "3 / 100",
+    "refs": [
+      "autovacuum_max_workers",
+      "max_connections"
+    ]
+  },
+  {
+    "id": "pairs-14",
+    "split": "dev",
+    "question": "Каковы типичные значения по умолчанию для max_wal_senders и max_parallel_workers_per_gather соответственно?",
+    "options": [
+      "2 / 10",
+      "4 / 2",
+      "10 / 4",
+      "10 / 2"
+    ],
+    "answer": "10 / 2",
+    "refs": [
+      "max_wal_senders",
+      "max_parallel_workers_per_gather"
+    ]
+  },
+  {
+    "id": "pairs-15",
+    "split": "dev",
+    "question": "Каковы типичные значения по умолчанию для max_worker_processes и autovacuum_max_workers соответственно?",
+    "options": [
+      "3 / 8",
+      "8 / 3",
+      "4 / 3",
+      "8 / 4"
+    ],
+    "answer": "8 / 3",
+    "refs": [
+      "max_worker_processes",
+      "autovacuum_max_workers"
+    ]
+  },
+  {
+    "id": "pairs-16",
+    "split": "dev",
+    "question": "Каковы типичные значения по умолчанию для max_wal_senders и default_statistics_target соответственно?",
+    "options": [
+      "100 / 10",
+      "10 / 100",
+      "50 / 100",
+      "10 / 50"
+    ],
+    "answer": "10 / 100",
+    "refs": [
+      "max_wal_senders",
+      "default_statistics_target"
+    ]
+  }
+]

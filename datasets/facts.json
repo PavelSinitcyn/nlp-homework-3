@@ -1,0 +1,242 @@
+[
+  {
+    "id": "facts-01",
+    "split": "test",
+    "question": "Каково типичное значение work_mem по умолчанию в PostgreSQL 17?",
+    "options": [
+      "1MB",
+      "8MB",
+      "4MB",
+      "64MB"
+    ],
+    "answer": "4MB",
+    "refs": [
+      "work_mem"
+    ]
+  },
+  {
+    "id": "facts-02",
+    "split": "test",
+    "question": "Каково типичное значение max_connections по умолчанию в PostgreSQL 17?",
+    "options": [
+      "50",
+      "200",
+      "500",
+      "100"
+    ],
+    "answer": "100",
+    "refs": [
+      "max_connections"
+    ]
+  },
+  {
+    "id": "facts-03",
+    "split": "test",
+    "question": "Каково типичное значение port по умолчанию в PostgreSQL 17?",
+    "options": [
+      "6432",
+      "5432",
+      "5433",
+      "3306"
+    ],
+    "answer": "5432",
+    "refs": [
+      "port"
+    ]
+  },
+  {
+    "id": "facts-04",
+    "split": "test",
+    "question": "Каково типичное значение autovacuum_max_workers по умолчанию в PostgreSQL 17?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": "3",
+    "refs": [
+      "autovacuum_max_workers"
+    ]
+  },
+  {
+    "id": "facts-05",
+    "split": "test",
+    "question": "Каково типичное значение checkpoint_timeout по умолчанию в PostgreSQL 17?",
+    "options": [
+      "15min",
+      "10min",
+      "1min",
+      "5min"
+    ],
+    "answer": "5min",
+    "refs": [
+      "checkpoint_timeout"
+    ]
+  },
+  {
+    "id": "facts-06",
+    "split": "test",
+    "question": "Каково типичное значение random_page_cost по умолчанию в PostgreSQL 17?",
+    "options": [
+      "2.0",
+      "4.0",
+      "1.0",
+      "8.0"
+    ],
+    "answer": "4.0",
+    "refs": [
+      "random_page_cost"
+    ]
+  },
+  {
+    "id": "facts-07",
+    "split": "test",
+    "question": "Каково типичное значение default_statistics_target по умолчанию в PostgreSQL 17?",
+    "options": [
+      "1000",
+      "100",
+      "50",
+      "10"
+    ],
+    "answer": "100",
+    "refs": [
+      "default_statistics_target"
+    ]
+  },
+  {
+    "id": "facts-08",
+    "split": "test",
+    "question": "Каково типичное значение maintenance_work_mem по умолчанию в PostgreSQL 17?",
+    "options": [
+      "128MB",
+      "8MB",
+      "64MB",
+      "4MB"
+    ],
+    "answer": "64MB",
+    "refs": [
+      "maintenance_work_mem"
+    ]
+  },
+  {
+    "id": "facts-09",
+    "split": "test",
+    "question": "Каково типичное значение max_worker_processes по умолчанию в PostgreSQL 17?",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "2"
+    ],
+    "answer": "8",
+    "refs": [
+      "max_worker_processes"
+    ]
+  },
+  {
+    "id": "facts-10",
+    "split": "test",
+    "question": "Каково типичное значение wal_level по умолчанию в PostgreSQL 17?",
+    "options": [
+      "replica",
+      "archive",
+      "logical",
+      "minimal"
+    ],
+    "answer": "replica",
+    "refs": [
+      "wal_level"
+    ]
+  },
+  {
+    "id": "facts-11",
+    "split": "test",
+    "question": "Каково типичное значение log_min_duration_statement по умолчанию в PostgreSQL 17?",
+    "options": [
+      "100",
+      "-1",
+      "1000",
+      "0"
+    ],
+    "answer": "-1",
+    "refs": [
+      "log_min_duration_statement"
+    ]
+  },
+  {
+    "id": "facts-12",
+    "split": "test",
+    "question": "Каково типичное значение autovacuum_vacuum_scale_factor по умолчанию в PostgreSQL 17?",
+    "options": [
+      "0.2",
+      "0.1",
+      "0.01",
+      "0.05"
+    ],
+    "answer": "0.2",
+    "refs": [
+      "autovacuum_vacuum_scale_factor"
+    ]
+  },
+  {
+    "id": "facts-13",
+    "split": "dev",
+    "question": "Каково типичное значение max_parallel_workers_per_gather по умолчанию в PostgreSQL 17?",
+    "options": [
+      "0",
+      "8",
+      "4",
+      "2"
+    ],
+    "answer": "2",
+    "refs": [
+      "max_parallel_workers_per_gather"
+    ]
+  },
+  {
+    "id": "facts-14",
+    "split": "dev",
+    "question": "Каково типичное значение seq_page_cost по умолчанию в PostgreSQL 17?",
+    "options": [
+      "1.0",
+      "4.0",
+      "2.0",
+      "0.1"
+    ],
+    "answer": "1.0",
+    "refs": [
+      "seq_page_cost"
+    ]
+  },
+  {
+    "id": "facts-15",
+    "split": "dev",
+    "question": "Каково типичное значение max_wal_senders по умолчанию в PostgreSQL 17?",
+    "options": [
+      "100",
+      "20",
+      "5",
+      "10"
+    ],
+    "answer": "10",
+    "refs": [
+      "max_wal_senders"
+    ]
+  },
+  {
+    "id": "facts-16",
+    "split": "dev",
+    "question": "Каково типичное значение autovacuum_naptime по умолчанию в PostgreSQL 17?",
+    "options": [
+      "1min",
+      "10min",
+      "5min",
+      "30min"
+    ],
+    "answer": "1min",
+    "refs": [
+      "autovacuum_naptime"
+    ]
+  }
+]

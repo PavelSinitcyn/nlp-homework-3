@@ -1,0 +1,9 @@
+.venv/
+runtime/
+models/
+data/*.pdf
+data/pages.json
+.DS_Store
+__pycache__/
+*.log
+*.tmp

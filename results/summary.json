@@ -1,0 +1,143 @@
+{
+  "systems": {
+    "smol": "SmolLM2 · 135M",
+    "qwen": "Qwen2.5 · 0.5B",
+    "bm25": "BM25",
+    "grams": "Триграммы",
+    "rrf": "Гибрид RRF",
+    "router": "Иерархический",
+    "graph": "Граф ссылок"
+  },
+  "labels": {
+    "facts": "Факты",
+    "search": "Навигация",
+    "refusal": "Ложные предпосылки",
+    "tools": "Задачи DBA",
+    "pairs": "Сравнение"
+  },
+  "table": {
+    "smol": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 3,
+        "tools": 5,
+        "pairs": 2
+      },
+      "total": 16,
+      "false": 3,
+      "mrr": null,
+      "hit": null,
+      "both": null
+    },
+    "qwen": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 8,
+        "tools": 11,
+        "pairs": 2
+      },
+      "total": 27,
+      "false": 4,
+      "mrr": null,
+      "hit": null,
+      "both": null
+    },
+    "bm25": {
+      "acc": {
+        "facts": 10,
+        "search": 3,
+        "refusal": 6,
+        "tools": 5,
+        "pairs": 4
+      },
+      "total": 28,
+      "false": 0,
+      "mrr": 0.2778,
+      "hit": 5,
+      "both": 3
+    },
+    "grams": {
+      "acc": {
+        "facts": 9,
+        "search": 2,
+        "refusal": 6,
+        "tools": 9,
+        "pairs": 6
+      },
+      "total": 32,
+      "false": 0,
+      "mrr": 0.1278,
+      "hit": 4,
+      "both": 4
+    },
+    "rrf": {
+      "acc": {
+        "facts": 11,
+        "search": 3,
+        "refusal": 6,
+        "tools": 6,
+        "pairs": 7
+      },
+      "total": 33,
+      "false": 0,
+      "mrr": 0.225,
+      "hit": 4,
+      "both": 6
+    },
+    "router": {
+      "acc": {
+        "facts": 12,
+        "search": 11,
+        "refusal": 6,
+        "tools": 8,
+        "pairs": 12
+      },
+      "total": 49,
+      "false": 0,
+      "mrr": 0.9375,
+      "hit": 12,
+      "both": 12
+    },
+    "graph": {
+      "acc": {
+        "facts": 12,
+        "search": 12,
+        "refusal": 6,
+        "tools": 8,
+        "pairs": 12
+      },
+      "total": 50,
+      "false": 0,
+      "mrr": 1.0,
+      "hit": 12,
+      "both": 12
+    }
+  },
+  "tuning": {
+    "grid": [
+      [
+        0,
+        0.3333333333333333
+      ],
+      [
+        0.5,
+        0.8888888888888888
+      ],
+      [
+        1,
+        0.8888888888888888
+      ],
+      [
+        1.5,
+        0.9444444444444444
+      ],
+      [
+        2,
+        0.9444444444444444
+      ]
+    ],
+    "best": 1.5
+  }
+}

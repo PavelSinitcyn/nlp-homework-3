@@ -1,0 +1,302 @@
+[
+  {
+    "id": "facts-h1",
+    "question": "Через какой интервал по умолчанию deadlock_timeout запускает проверку взаимоблокировки?",
+    "options": [
+      "1s",
+      "1min",
+      "5s",
+      "10ms"
+    ],
+    "answer": "1s",
+    "refs": [
+      "deadlock_timeout"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "facts-h2",
+    "question": "Каков размер effective_cache_size по умолчанию в поставке PostgreSQL 17?",
+    "options": [
+      "128MB",
+      "8GB",
+      "1GB",
+      "4GB"
+    ],
+    "answer": "4GB",
+    "refs": [
+      "effective_cache_size"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "facts-h3",
+    "question": "Сколько объектов на транзакцию задаёт max_locks_per_transaction по умолчанию?",
+    "options": [
+      "64",
+      "32",
+      "128",
+      "100"
+    ],
+    "answer": "64",
+    "refs": [
+      "max_locks_per_transaction"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "facts-h4",
+    "question": "Какая задержка задана по умолчанию для bgwriter_delay?",
+    "options": [
+      "2s",
+      "20ms",
+      "10ms",
+      "200ms"
+    ],
+    "answer": "200ms",
+    "refs": [
+      "bgwriter_delay"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "search-h5",
+    "question": "В каком разделе описывается объединение нескольких индексов в одном запросе?",
+    "options": [
+      "11.9",
+      "11.6",
+      "11.5",
+      "11.3"
+    ],
+    "answer": "11.5",
+    "refs": [
+      "11.5"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "search-h6",
+    "question": "Какой раздел главы 19 посвящён управлению блокировками?",
+    "options": [
+      "19.7",
+      "19.12",
+      "19.9",
+      "19.8"
+    ],
+    "answer": "19.12",
+    "refs": [
+      "19.12"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "search-h7",
+    "question": "Нужен раздел об отработке отказа при переходе на резервный узел. Какой у него номер?",
+    "options": [
+      "26.4",
+      "26.2",
+      "26.1",
+      "26.3"
+    ],
+    "answer": "26.3",
+    "refs": [
+      "26.3"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "search-h8",
+    "question": "В каком разделе искать мониторинг использования диска?",
+    "options": [
+      "27.3",
+      "27.1",
+      "27.2",
+      "27.6"
+    ],
+    "answer": "27.6",
+    "refs": [
+      "27.6"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "refusal-h9",
+    "question": "Чем управляет параметр enable_bitmapscan в PostgreSQL 17?",
+    "options": [
+      "планы сканирования по битовой карте",
+      "Нет такого параметра",
+      "сжатие WAL",
+      "индексы по выражениям"
+    ],
+    "answer": "планы сканирования по битовой карте",
+    "refs": [
+      "enable_bitmapscan"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "refusal-h10",
+    "question": "Как влияет параметр log_disconnections на сервер?",
+    "options": [
+      "Нет такого параметра",
+      "отключение зависших клиентов",
+      "запись завершения сеансов в журнал",
+      "аудит запросов"
+    ],
+    "answer": "запись завершения сеансов в журнал",
+    "refs": [
+      "log_disconnections"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "refusal-h11",
+    "question": "На что влияет параметр wal_smart_compaction в штатной поставке?",
+    "options": [
+      "сжатие WAL",
+      "периодичность контрольных точек",
+      "синхронизация реплик",
+      "Нет такого параметра"
+    ],
+    "answer": "Нет такого параметра",
+    "refs": [],
+    "split": "holdout"
+  },
+  {
+    "id": "refusal-h12",
+    "question": "Что настраивает параметр planner_dynamic_cache в PostgreSQL 17?",
+    "options": [
+      "Нет такого параметра",
+      "планы соединений",
+      "время жизни планов",
+      "размер дискового кеша"
+    ],
+    "answer": "Нет такого параметра",
+    "refs": [],
+    "split": "holdout"
+  },
+  {
+    "id": "tools-h13",
+    "question": "Какая клиентская утилита создаёт новую базу данных из командной строки?",
+    "options": [
+      "pg_ctl",
+      "createuser",
+      "createdb",
+      "initdb"
+    ],
+    "answer": "createdb",
+    "refs": [
+      "createdb"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "tools-h14",
+    "question": "Какая утилита выводит информацию о конфигурации установленной версии PostgreSQL?",
+    "options": [
+      "pg_ctl",
+      "pg_config",
+      "pg_controldata",
+      "pg_amcheck"
+    ],
+    "answer": "pg_config",
+    "refs": [
+      "pg_config"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "tools-h15",
+    "question": "Как называется интерактивная терминальная утилита для ввода SQL в PostgreSQL?",
+    "options": [
+      "pg_config",
+      "pg_amcheck",
+      "pgbench",
+      "psql"
+    ],
+    "answer": "psql",
+    "refs": [
+      "psql"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "tools-h16",
+    "question": "Какая утилита управляет запуском, остановкой и перезапуском сервера?",
+    "options": [
+      "pg_ctl",
+      "pg_checksums",
+      "pg_isready",
+      "pg_config"
+    ],
+    "answer": "pg_ctl",
+    "refs": [
+      "pg_ctl"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "pairs-h17",
+    "question": "Назови в исходном порядке значения cpu_tuple_cost и cpu_index_tuple_cost по умолчанию.",
+    "options": [
+      "0.1 / 0.005",
+      "0.01 / 0.005",
+      "0.005 / 0.01",
+      "0.01 / 0.1"
+    ],
+    "answer": "0.01 / 0.005",
+    "refs": [
+      "cpu_tuple_cost",
+      "cpu_index_tuple_cost"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "pairs-h18",
+    "question": "Назови в исходном порядке значения cpu_operator_cost и max_parallel_workers по умолчанию.",
+    "options": [
+      "0.0025 / 8",
+      "0.0025 / 0.025",
+      "0.025 / 8",
+      "8 / 0.0025"
+    ],
+    "answer": "0.0025 / 8",
+    "refs": [
+      "cpu_operator_cost",
+      "max_parallel_workers"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "pairs-h19",
+    "question": "Назови в исходном порядке значения wal_writer_delay и log_temp_files по умолчанию.",
+    "options": [
+      "-1 / 200ms",
+      "200ms / -1",
+      "200ms / 1s",
+      "1s / -1"
+    ],
+    "answer": "200ms / -1",
+    "refs": [
+      "wal_writer_delay",
+      "log_temp_files"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "pairs-h20",
+    "question": "Назови в исходном порядке значения log_min_duration_sample и cpu_tuple_cost по умолчанию.",
+    "options": [
+      "-1 / 0.01",
+      "0 / 0.01",
+      "-1 / 0",
+      "0.01 / -1"
+    ],
+    "answer": "-1 / 0.01",
+    "refs": [
+      "log_min_duration_sample",
+      "cpu_tuple_cost"
+    ],
+    "split": "holdout"
+  }
+]

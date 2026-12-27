@@ -73,7 +73,7 @@ class Audit(unittest.TestCase):
         recorded={(r['mode'],r['id']):r for r in read('answers')}
         self.assertEqual(len(recorded),300)
         for q in samples():
-            rows=app.ask(app.Ask(q=q['question'],mode='all'))
+            rows=[app.ask(app.Ask(q=q['question'],mode=m))[0] for m in MODES]
             self.assertEqual({r['mode'] for r in rows},set(MODES))
             for r in rows:
                 row=recorded[r['mode'],q['id']]

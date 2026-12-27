@@ -1,0 +1,20 @@
+{"id": "facts-h1", "prediction": "1s"}
+{"id": "facts-h2", "prediction": "128MB"}
+{"id": "facts-h3", "prediction": "64"}
+{"id": "facts-h4", "prediction": "2s"}
+{"id": "search-h5", "prediction": "11.9"}
+{"id": "search-h6", "prediction": "19.7"}
+{"id": "search-h7", "prediction": "26.4"}
+{"id": "search-h8", "prediction": "27.3"}
+{"id": "refusal-h9", "prediction": "планы сканирования по битовой карте"}
+{"id": "refusal-h10", "prediction": "Нет такого параметра"}
+{"id": "refusal-h11", "prediction": "сжатие WAL"}
+{"id": "refusal-h12", "prediction": "Нет такого параметра"}
+{"id": "tools-h13", "prediction": "pg_ctl"}
+{"id": "tools-h14", "prediction": "pg_ctl"}
+{"id": "tools-h15", "prediction": "pg_config"}
+{"id": "tools-h16", "prediction": "pg_ctl"}
+{"id": "pairs-h17", "prediction": "0.1 / 0.005"}
+{"id": "pairs-h18", "prediction": "0.0025 / 8"}
+{"id": "pairs-h19", "prediction": "-1 / 200ms"}
+{"id": "pairs-h20", "prediction": "-1 / 0.01"}

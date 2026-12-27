@@ -24,10 +24,10 @@ function route(){
  if(view==='eval'){metrics();return}
  if(view==='book'){book();return}
  const cmp=view==='compare';
- $('page').innerHTML=(cmp?'<h1>Пять методов поиска</h1><p class="sub">Сравните ответы на один вопрос и откройте найденные страницы.</p>':
+ $('page').innerHTML=(cmp?'<h1>Сравнение методов поиска</h1><p class="sub">Сравните ответы на один вопрос и откройте найденные страницы.</p>':
  '<div class="hero"><div><div class="over">База знаний · PostgreSQL 17.12</div><h1>Спросите о PostgreSQL</h1><p>Настройка сервера, индексы и оптимизация запросов. Каждый ответ можно сверить с руководством.</p></div><img src="/atlas.svg" alt=""></div>')+
  '<form class="prompt"><textarea id="q" rows="3" maxlength="450" minlength="2" required aria-label="Вопрос" placeholder="Например, для чего нужен autovacuum?"></textarea><div class="foot">'+
- (cmp?'<div class="pill">Все 5 версий</div>':'<div class="field"><small>Метод поиска</small><select id="mode" aria-label="Метод поиска" onchange="mode=this.value">'+opts(info.modes,mode)+'</select></div>')+
+ (cmp?'<div class="pill">Все методы</div>':'<div class="field"><small>Метод поиска</small><select id="mode" aria-label="Метод поиска" onchange="mode=this.value">'+opts(info.modes,mode)+'</select></div>')+
  '<button id="submit" class="primary">'+(cmp?'Сравнить':'Спросить')+icon('arrow')+'</button></div></form><section id="answer"></section>'+
  '<div class="row"><h2>Примеры вопросов</h2></div><div class="tiles">'+examples.map(([k,t],i)=>'<button class="tile" onclick="ask(examples['+i+'][1])"><span class="glyph">'+icon(k)+'</span>'+esc(t)+icon('go')+'</button>').join('')+'</div>';
  $('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask($('q').value)}};
@@ -52,7 +52,7 @@ async function ask(text){
 }
 async function explain(btn,i){
  const target=$('more'+i);btn.disabled=true;target.textContent='Локальная модель готовит пересказ. На CPU это может занять несколько минут…';
- try{const res=await api('explain',{q:lastQ,mode:lastRows[i].mode});target.innerHTML='<b>Черновик Qwen2.5</b><p>'+esc(res.text)+'</p><small>Сверьте с PDF. Пересказ может содержать ошибки.</small>'}
+ try{const res=await api('explain',{q:lastQ,mode:lastRows[i].mode});target.innerHTML='<b>Черновик Qwen2.5 '+(info.pro?'1.5B':'0.5B')+'</b><p>'+esc(res.text)+'</p><small>Сверьте с PDF. Пересказ может содержать ошибки.</small>'}
  catch(e){target.textContent=e.message}finally{btn.disabled=false}
 }
 function book(){
@@ -68,15 +68,33 @@ function diagnostics(){
  return '<section class="box"><h2>Поиск и ложные утверждения</h2><small>Hit и Both показывают, сколько раз нужный раздел или оба параметра вошли в первые пять результатов. MRR — средний обратный ранг раздела. Последняя колонка показывает ошибки на шести вымышленных именах.</small><div class="table"><table><thead><tr><th>Система</th><th>Hit@5</th><th>MRR@5</th><th>Both@5</th><th>Ошибки</th></tr></thead><tbody>'+
  Object.entries(report.table).map(([k,r])=>'<tr><td>'+esc(report.systems[k])+'</td><td>'+(r.hit==null?'—':r.hit+'/12')+'</td><td>'+(r.mrr==null?'—':r.mrr.toFixed(3))+'</td><td>'+(r.both==null?'—':r.both+'/12')+'</td><td>'+r.false+'/6</td></tr>').join('')+'</tbody></table></div></section>'
 }
+function atlasPanel(){
+ if(!report.pro)return '';
+ const {splits,records}=report.pro;
+ const row=(name,r,n)=>'<tr><td>'+esc(name)+'</td>'+Object.keys(report.labels).map(k=>'<td>'+r.acc[k]+'</td>').join('')+'<td>'+r.total+'/'+n+' · '+(100*r.total/n).toFixed(1)+'%</td></tr>';
+ const table='<div class="table"><table><thead><tr><th>Выборка</th><th>Факты</th><th>Раздел</th><th>Предпосылки</th><th>Утилиты</th><th>Пары</th><th>Всего</th></tr></thead><tbody>';
+ const extended=report.extended?'<section class="box"><h2>Проверка на новых объектах</h2><small>Первые две модели выбирают букву без справки. Пять исходных ассистентов оцениваются по тексту и страницам. Atlas выбирает текст варианта. Разные правила оценки учитывайте отдельно.</small>'+table+
+ Object.entries(report.extended).map(([m,v])=>row(report.systems[m],v.holdout,20)).join('')+row('Atlas · 1.5B',splits.holdout,20)+'</tbody></table></div></section>':'';
+ return '<section class="box"><h2>Atlas · Qwen2.5 1.5B</h2><small>MiniLM и Cross-Encoder · выбор текста из четырёх вариантов без бонуса к логитам. В новой выборке другие объекты документации.</small>'+table+
+ (report.control?row('Без поиска · исходные',report.control.splits.test,60):'')+row('Atlas · исходные',splits.test,60)+(report.control?row('Без поиска · новые',report.control.splits.holdout,20):'')+row('Atlas · новые',splits.holdout,20)+'</tbody></table></div>'+
+ '<div class="filters"><select id="atlasSplit" aria-label="Выборка" onchange="atlasRows()"><option value="test">Исходные · 60</option><option value="holdout">Новые · 20</option></select><select id="atlasTask" aria-label="Задача Atlas" onchange="atlasRows()">'+opts(report.labels,'facts')+'</select></div><div id="atlasRows"></div></section>'+extended
+}
+function atlasRows(){
+ if(!$('atlasRows'))return;
+ $('atlasRows').innerHTML=report.pro.records.filter(r=>r.split===$('atlasSplit').value&&r.id.startsWith($('atlasTask').value+'-')).map(r=>{
+ const x=r.result,control=report.control?.records.find(z=>z.id===r.id);
+ return '<details><summary class="'+(r.correct?'good':'error')+'">'+(r.correct?'✓ ':'✕ ')+esc(r.question)+'</summary><p>Ответ Qwen 1.5B: <b>'+esc(x.prediction)+'</b>'+(control?'<br>Без справки: '+esc(control.result.prediction):'')+'<br>Эталон: <b>'+esc(r.answer)+'</b></p><p>Варианты: '+r.options.map(esc).join(' · ')+'</p><p>Справка: '+esc(x.context)+'</p>'+x.used.map(d=>pdf(d.page,d.key+' · '+d.page)).join(' ')+(info.pro?'<div class="filters"><button class="outline" data-id="'+esc(r.id)+'" data-mode="atlas" onclick="replay(this)">Запустить Atlas заново</button><p aria-live="polite"></p><button class="outline" data-id="'+esc(r.id)+'" data-mode="control" onclick="replay(this)">Без поиска</button><p aria-live="polite"></p></div>':'')+'</details>'
+ }).join('')
+}
 async function metrics(){
  $('page').innerHTML='<h1>Бенчмарк</h1><p class="sub">60 вопросов · 5 наборов по 12 заданий · 7 систем</p><div id="scores">Загружаю результаты…</div>';
  try{report=await api('benchmark');if(view!=='eval')return;
- $('scores').innerHTML=matrix('Выбор из четырёх вариантов',report.table,'Первые две модели отвечают без документов. В остальных версиях SmolLM2 получает справку и +6 к логиту буквы при точном совпадении варианта с извлечённым ответом.')+
+ $('scores').innerHTML=atlasPanel()+matrix('Исходный эксперимент с бонусом',report.table,'Первые две модели отвечают без документов. В остальных версиях SmolLM2 получает справку и +6 к логиту буквы при точном совпадении варианта с извлечённым ответом.')+
  matrix('Qwen со справкой без бонуса',report.extra?.qwen_rag,'Те же вопросы и варианты. Для сравнения используйте строку Qwen2.5 без документов в первой таблице.')+
  matrix('SmolLM2 со справкой без бонуса',report.extra?.neutral,'После отключения поправки SmolLM2 всегда выбирала A. В этом тесте извлечение и правило выбора определили прирост баллов первой таблицы.')+
  matrix('Ответы приложения с источниками',report.extra?.answers,'Вопросы отправили без вариантов. Проверили текст по правилам и ссылки на нужные страницы. Для вымышленного имени ожидали отказ. Дополнительный пересказ Qwen в эту проверку не входит.')+
  diagnostics()+
- '<article class="box"><h2>Проверить отдельные ответы</h2><div class="filters"><select id="sys" aria-label="Система" onchange="inspectRows()">'+opts(report.systems,'graph')+'</select><select id="task" aria-label="Датасет" onchange="inspectRows()">'+opts(report.labels,'facts')+'</select></div><div id="rows"></div></article>';inspectRows()
+ '<article class="box"><h2>Проверить отдельные ответы</h2><div class="filters"><select id="sys" aria-label="Система" onchange="inspectRows()">'+opts(report.systems,'graph')+'</select><select id="task" aria-label="Датасет" onchange="inspectRows()">'+opts(report.labels,'facts')+'</select></div><div id="rows"></div></article>';atlasRows();inspectRows()
  }catch(e){if($('scores'))$('scores').textContent=e.message}
 }
 function inspectRows(){
@@ -99,4 +117,4 @@ async function replay(btn){
  }catch(e){out.textContent=e.message}finally{btn.disabled=false}
 }
 window.onhashchange=route;
-api('info').then(x=>{info=x;$('status').textContent=x.pages.toLocaleString('ru')+' страниц в индексе';route()}).catch(e=>$('page').textContent=e.message);
+api('info').then(x=>{info=x;if(x.pro)mode='atlas';$('status').textContent=x.pages.toLocaleString('ru')+' страниц в индексе';route()}).catch(e=>$('page').textContent=e.message);

@@ -1,0 +1,156 @@
+{
+  "smol": {
+    "test": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 3,
+        "tools": 5,
+        "pairs": 2
+      },
+      "total": 16
+    },
+    "holdout": {
+      "acc": {
+        "facts": 2,
+        "search": 0,
+        "refusal": 2,
+        "tools": 1,
+        "pairs": 2
+      },
+      "total": 7
+    }
+  },
+  "qwen": {
+    "test": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 8,
+        "tools": 11,
+        "pairs": 2
+      },
+      "total": 27
+    },
+    "holdout": {
+      "acc": {
+        "facts": 2,
+        "search": 0,
+        "refusal": 2,
+        "tools": 4,
+        "pairs": 2
+      },
+      "total": 10
+    }
+  },
+  "bm25": {
+    "test": {
+      "acc": {
+        "facts": 9,
+        "search": 2,
+        "refusal": 12,
+        "tools": 0,
+        "pairs": 3
+      },
+      "total": 26
+    },
+    "holdout": {
+      "acc": {
+        "facts": 4,
+        "search": 1,
+        "refusal": 4,
+        "tools": 0,
+        "pairs": 2
+      },
+      "total": 11
+    }
+  },
+  "grams": {
+    "test": {
+      "acc": {
+        "facts": 8,
+        "search": 0,
+        "refusal": 12,
+        "tools": 8,
+        "pairs": 4
+      },
+      "total": 32
+    },
+    "holdout": {
+      "acc": {
+        "facts": 3,
+        "search": 0,
+        "refusal": 4,
+        "tools": 4,
+        "pairs": 1
+      },
+      "total": 12
+    }
+  },
+  "rrf": {
+    "test": {
+      "acc": {
+        "facts": 11,
+        "search": 2,
+        "refusal": 12,
+        "tools": 1,
+        "pairs": 6
+      },
+      "total": 32
+    },
+    "holdout": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 4,
+        "tools": 1,
+        "pairs": 3
+      },
+      "total": 14
+    }
+  },
+  "router": {
+    "test": {
+      "acc": {
+        "facts": 12,
+        "search": 11,
+        "refusal": 12,
+        "tools": 7,
+        "pairs": 12
+      },
+      "total": 54
+    },
+    "holdout": {
+      "acc": {
+        "facts": 4,
+        "search": 4,
+        "refusal": 4,
+        "tools": 4,
+        "pairs": 4
+      },
+      "total": 20
+    }
+  },
+  "graph": {
+    "test": {
+      "acc": {
+        "facts": 12,
+        "search": 12,
+        "refusal": 12,
+        "tools": 7,
+        "pairs": 12
+      },
+      "total": 55
+    },
+    "holdout": {
+      "acc": {
+        "facts": 4,
+        "search": 4,
+        "refusal": 4,
+        "tools": 4,
+        "pairs": 4
+      },
+      "total": 20
+    }
+  }
+}

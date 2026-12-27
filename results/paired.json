@@ -1,0 +1,113 @@
+{
+  "test": {
+    "baseline": {
+      "acc": {
+        "facts": 4,
+        "search": 2,
+        "refusal": 11,
+        "tools": 7,
+        "pairs": 1
+      },
+      "total": 25,
+      "size": 60
+    },
+    "atlas": {
+      "acc": {
+        "facts": 11,
+        "search": 12,
+        "refusal": 10,
+        "tools": 10,
+        "pairs": 12
+      },
+      "total": 55,
+      "size": 60
+    },
+    "fixed": [
+      "facts-01",
+      "facts-04",
+      "facts-05",
+      "facts-07",
+      "facts-08",
+      "facts-09",
+      "facts-12",
+      "pairs-01",
+      "pairs-02",
+      "pairs-03",
+      "pairs-05",
+      "pairs-06",
+      "pairs-07",
+      "pairs-08",
+      "pairs-09",
+      "pairs-10",
+      "pairs-11",
+      "pairs-12",
+      "search-01",
+      "search-02",
+      "search-03",
+      "search-05",
+      "search-06",
+      "search-07",
+      "search-08",
+      "search-09",
+      "search-11",
+      "search-12",
+      "tools-05",
+      "tools-06",
+      "tools-10",
+      "tools-11"
+    ],
+    "lost": [
+      "refusal-09",
+      "tools-12"
+    ],
+    "errors": [
+      "facts-11",
+      "refusal-01",
+      "refusal-09",
+      "tools-09",
+      "tools-12"
+    ]
+  },
+  "holdout": {
+    "baseline": {
+      "acc": {
+        "facts": 0,
+        "search": 1,
+        "refusal": 3,
+        "tools": 3,
+        "pairs": 0
+      },
+      "total": 7,
+      "size": 20
+    },
+    "atlas": {
+      "acc": {
+        "facts": 4,
+        "search": 4,
+        "refusal": 3,
+        "tools": 3,
+        "pairs": 4
+      },
+      "total": 18,
+      "size": 20
+    },
+    "fixed": [
+      "facts-h1",
+      "facts-h2",
+      "facts-h3",
+      "facts-h4",
+      "search-h5",
+      "search-h7",
+      "search-h8",
+      "pairs-h17",
+      "pairs-h18",
+      "pairs-h19",
+      "pairs-h20"
+    ],
+    "lost": [],
+    "errors": [
+      "refusal-h10",
+      "tools-h13"
+    ]
+  }
+}

@@ -2,12 +2,13 @@
 import json
 import re
 from app import app, ask, Ask
-from engine import Index
+from engine import Index, MODES
 from local_llm import samples
 from stats import OUT
 
 # Required concepts in the quoted Russian parameter definitions, fixed before scoring.
 CONCEPTS={
+    'enable_bitmapscan': ('битов','сканирован'), 'log_disconnections': ('завершен','сеанс'),
     'wal_compression': ('сжим|сжат','образ','страниц','wal'),
     'log_lock_waits': ('журнал','ожида','блокиров'),
     'enable_hashjoin': ('соединен','хеш'),
@@ -46,7 +47,8 @@ def run():
     refs=json.loads((OUT/'sources.json').read_text())
     rows=[]
     for q in samples():
-        for result in ask(Ask(q=q['question'], mode='all')):
+        for mode in MODES:
+            result=ask(Ask(q=q['question'],mode=mode))[0]
             used=[dict(key=x['key'],page=x['page']) for x in result['sources'] if x['used']]
             row=dict(id=q['id'],mode=result['mode'],answer=result['answer'],
                      refused=result['refused'],used=used)

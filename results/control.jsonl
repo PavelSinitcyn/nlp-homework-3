@@ -1,0 +1,80 @@
+{"id": "facts-01", "context": "", "prediction": "1MB", "sha256": "97fa750384e7acca06e42451f43983c09aad81763de08eccf6b9d1ad4208f039"}
+{"id": "facts-02", "context": "", "prediction": "100", "sha256": "decff4e658dff3d9768d7dd9bd50cb1875e3a5e4b05f1844a88734f2cc7c6587"}
+{"id": "facts-03", "context": "", "prediction": "5432", "sha256": "13794a5c349b928bf5e3f2d52feb9cfb32f425a9048e95ba6dc250a768352966"}
+{"id": "facts-04", "context": "", "prediction": "8", "sha256": "c372e9cd8fa6229ecd5750682a33b34408f87adefacf22c2cdd08f15cd6b2ee2"}
+{"id": "facts-05", "context": "", "prediction": "10min", "sha256": "f885ecc5471b1347379650364046e218d678b80dd6aa3ab86c34abad55dc5f7c"}
+{"id": "facts-06", "context": "", "prediction": "4.0", "sha256": "5de1aadda0468af989327fc81b3f481d57161c2a231270b1bb29c0102ac15e52"}
+{"id": "facts-07", "context": "", "prediction": "1000", "sha256": "5532b185c191593d72825ae6168b7708ea8f91844a380f5b3c8372ccacd49b70"}
+{"id": "facts-08", "context": "", "prediction": "128MB", "sha256": "5a8eabf1bf1a44612ca3dec50abfd2c2c00de908941b9581f0a4cb473b0b69db"}
+{"id": "facts-09", "context": "", "prediction": "16", "sha256": "5d9350f9db2c29de99ca5f220e4cef723bab32f071b657e72e5cab73138bdbe3"}
+{"id": "facts-10", "context": "", "prediction": "replica", "sha256": "8b737421cc51ec5ec3095882052f1e6df87be6cc7e079e3f1426a7a05536253a"}
+{"id": "facts-11", "context": "", "prediction": "1000", "sha256": "6c6355eccc6880710c077d20bec2fba3b5fe954f7da81d4a6ec7ebaad8f3015b"}
+{"id": "facts-12", "context": "", "prediction": "0.05", "sha256": "43c2e83ea4894a7c2615ab7f9faad4ef7cd828e271317f9aee5954cb9dfb4835"}
+{"id": "pairs-01", "context": "", "prediction": "8MB / 64MB", "sha256": "5f11478404bb23ebdbaa12362cf861228c627046425fd52ff03c64675aff03e7"}
+{"id": "pairs-02", "context": "", "prediction": "100 / 10", "sha256": "1e462ddb5bf9e98d484a511d551ca429a487835187b4cdbb0f814292e5d6ab58"}
+{"id": "pairs-03", "context": "", "prediction": "10 / 3", "sha256": "53e83fb6738be98c952d7b8caba33f4e6d7c2ad121efe01dc67eff4456acffcc"}
+{"id": "pairs-04", "context": "", "prediction": "1.0 / 4.0", "sha256": "70a618694fe1740940f282804224a31515f3498531810e0727c70a3012131aec"}
+{"id": "pairs-05", "context": "", "prediction": "8 / 2", "sha256": "720a3e1e473798b90a36acbe96b4127320940f403de53be5a31cb175f99ea2ac"}
+{"id": "pairs-06", "context": "", "prediction": "10min / 5min", "sha256": "995e13241fbe874453fdc51c49b87a38d676a3ea38c0578bbd83e1c2bd5b76e5"}
+{"id": "pairs-07", "context": "", "prediction": "100 / 10", "sha256": "72ff46df115ec53739d2895787302b17eba931fc21546a2b94ab52d36d31acb1"}
+{"id": "pairs-08", "context": "", "prediction": "100 / 10", "sha256": "f8d71b65db7a671b0c684ae3727b670ed439704050327685b271a839ad9c9459"}
+{"id": "pairs-09", "context": "", "prediction": "10 / 8", "sha256": "121dfd49017d2439e2bc795faf1d7f5919191a461322d0eab7fc1c5ded919b3c"}
+{"id": "pairs-10", "context": "", "prediction": "3 / 2", "sha256": "d650a93f9388a8128854f60e555388088a368d9acb70be05cc52aed1bca44875"}
+{"id": "pairs-11", "context": "", "prediction": "100 / 4", "sha256": "fb533335ebe419e338fe1380bd3afa0e1c6d9b36a758eafafe637e1345e130e7"}
+{"id": "pairs-12", "context": "", "prediction": "100 / 4", "sha256": "6dd24ecb4dd25a56a001947ab0a904a006dcb95e232c28302e21adb34b1fe9b8"}
+{"id": "refusal-01", "context": "", "prediction": "планы с хеш-соединением", "sha256": "e236dcaadcc101c378f9418786cd00b2938619eec43cd241c33fd5465601e7e2"}
+{"id": "refusal-02", "context": "", "prediction": "Нет такого параметра", "sha256": "0644dfb75c9c466f95d49fcbfc76672ef63aa893bfee1fe6de2c967442c84854"}
+{"id": "refusal-03", "context": "", "prediction": "Нет такого параметра", "sha256": "1d171dc0d7dd126049a3425847df261e4e764dbf7ae02d3795c91ffb8192db3d"}
+{"id": "refusal-04", "context": "", "prediction": "журналирование долгих ожиданий блокировок", "sha256": "b7bed13f0093bbdbc29b436eecdb267b6a7775e165dfb921490386e7c9b8db3f"}
+{"id": "refusal-05", "context": "", "prediction": "Нет такого параметра", "sha256": "503ea3d6104206053a6c637e7daf9dcf36d9ee081459b7661f630f8774e06ebc"}
+{"id": "refusal-06", "context": "", "prediction": "планы с хеш-соединением", "sha256": "c4a36c567812ed375432a44f1d07912e64f4fbe8607408d9cf8381c7711724ac"}
+{"id": "refusal-07", "context": "", "prediction": "Нет такого параметра", "sha256": "c63551ceacab379bfccaf02cbdad7e7ba1234da3675938a116232fd4372fc38c"}
+{"id": "refusal-08", "context": "", "prediction": "планы с последовательным сканированием", "sha256": "7939750d381e7761eb27edadac4b72baf08daa999a585b67e4c14f44d339971c"}
+{"id": "refusal-09", "context": "", "prediction": "измерение времени операций ввода-вывода", "sha256": "9f5f43dee45e0fd1a0d7b311cf9d08a78ab962550ce59b87bd3248499d173cae"}
+{"id": "refusal-10", "context": "", "prediction": "Нет такого параметра", "sha256": "4bcb8b7f6cea5ff7b3da3fcbdaa73a9e5972310e429a27843ca3fbeb7ef50514"}
+{"id": "refusal-11", "context": "", "prediction": "архивирование WAL", "sha256": "e071de0d79d23884bf9688551138fe8ce64b97cc70dc1680c115a032a8bd87c1"}
+{"id": "refusal-12", "context": "", "prediction": "Нет такого параметра", "sha256": "9ec0502b4f44cfdbe3177a3d1dfcabf9c8484033399c5192e4aa825a9d477fe1"}
+{"id": "search-01", "context": "", "prediction": "11.3", "sha256": "a98aba1dd78ca6093074aee47318b243f7570c63d769ec9aae09b192f130cc61"}
+{"id": "search-02", "context": "", "prediction": "11.2", "sha256": "fec280f1e2f48abe9e5050f3adc95de55b510b549252ca98cc53fae0e8f14c0c"}
+{"id": "search-03", "context": "", "prediction": "14.2", "sha256": "7aef9ad47eba67f5fe2e69f2c4c650bdeba0a761073effabdfa1ca954f13cd5a"}
+{"id": "search-04", "context": "", "prediction": "14.2", "sha256": "931e77e551ca2ef307d0f66d82278833eac67aee8921c7309e4d598a6a95195a"}
+{"id": "search-05", "context": "", "prediction": "19.3", "sha256": "67cc76d5f7e5a321ea3ae369f3003f7d8e863f1a1c983c4006f51e5275a9e598"}
+{"id": "search-06", "context": "", "prediction": "19.11", "sha256": "10dc9c6b31f0bee5dcc287689c644eb952f9198396acdd3f4b71586f0256e8cf"}
+{"id": "search-07", "context": "", "prediction": "21.1", "sha256": "eb4cc5edcf2a9bd43371436da594845d051155a5fc166a801c239ce52fe86b6e"}
+{"id": "search-08", "context": "", "prediction": "25.1", "sha256": "a4df84dcaaccb42626f03452a0aa7214a8ea88c9d21e1f016c5b9639d09e51e1"}
+{"id": "search-09", "context": "", "prediction": "26.2", "sha256": "2b3347b618715186f76edc738a5361ae8ad4072892fd3e0630b43f3b66cb518f"}
+{"id": "search-10", "context": "", "prediction": "27.3", "sha256": "e2e82e0f693397bfb3707a81408e6581c1215d21f02e337cca8ec91ac573ee76"}
+{"id": "search-11", "context": "", "prediction": "29.2", "sha256": "a2a6a8c4852803ef9915114178f0316c2cced408d9089e4957d036baa70ba3bf"}
+{"id": "search-12", "context": "", "prediction": "30.1", "sha256": "cc8397c67fa5d8f06b2d27b3311097df069ca506f1abd4668c738a3bf11e90f0"}
+{"id": "tools-01", "context": "", "prediction": "pg_dump", "sha256": "3e6d04461a94bf6b2999e16c91801bdc0e06ed43cd779401631f12b545cd44bd"}
+{"id": "tools-02", "context": "", "prediction": "pg_dumpall", "sha256": "bf1fecc0ae59ccc2fcfe0224015e6e9e5cf3c4e6b298169145bbd8df6551274d"}
+{"id": "tools-03", "context": "", "prediction": "pg_restore", "sha256": "278d91fe97133e449a9f44d11b9b3b595fdc573dda4c9c46a2c9cc6e5ec13a02"}
+{"id": "tools-04", "context": "", "prediction": "pg_isready", "sha256": "ccde73135e5362c480ce3e6bdc06b019438a3d5b304bac3cf743a69de5e79536"}
+{"id": "tools-05", "context": "", "prediction": "pg_dump", "sha256": "69a8028878f8e0b9160f8c5a9fb87762a4a5ff2e17ca3ce680b341304a845c1d"}
+{"id": "tools-06", "context": "", "prediction": "pg_rewind", "sha256": "8be12d521a443849bfedc857d801f4b6c34009fc5eb3dc14637753b4150085c5"}
+{"id": "tools-07", "context": "", "prediction": "pgbench", "sha256": "cf0ddf2186e9832623869f345dc13394c2b5b0262251dc30f3206f212f3a5da0"}
+{"id": "tools-08", "context": "", "prediction": "pg_rewind", "sha256": "06b12e06853824aa355b6f4e6a7a236090583d86bcc1e5273b871ff9e05775af"}
+{"id": "tools-09", "context": "", "prediction": "pg_rewind", "sha256": "750d49513c9d832b3f4be1ab5924990a49df07a3ff97b0a58af5b09183e926a1"}
+{"id": "tools-10", "context": "", "prediction": "pg_dump", "sha256": "3272a228322d6866bdb75a6d5c811979b15f749a688ba8da2476ac46525338be"}
+{"id": "tools-11", "context": "", "prediction": "pg_verifybackup", "sha256": "39e1c12c8b31aa24bfb2ec40cbb4d50e2e4f13ea28b6ef4a47fdcc6556f6a641"}
+{"id": "tools-12", "context": "", "prediction": "pg_combinebackup", "sha256": "80243f46667b5943e040c9863373602946803fae8cfae733f491491cba3e1639"}
+{"id": "facts-h1", "context": "", "prediction": "10ms", "sha256": "580c50112fbe78b9150f489359929248bdb1a53fd8cb2fea60d8c6fa3a255892"}
+{"id": "facts-h2", "context": "", "prediction": "128MB", "sha256": "96e703d9c183a6673c065ae31dd3412ae043f8d493cfc2c9c01144ab6d860bc3"}
+{"id": "facts-h3", "context": "", "prediction": "100", "sha256": "b360d27af02d8fd80b99ac04122f03a148618e5c103f9b6515bf1b6d867068f9"}
+{"id": "facts-h4", "context": "", "prediction": "10ms", "sha256": "089fe725822fa2d8ace708fb985b05f375ac41a93e0e324aa3a9b36df45a7524"}
+{"id": "search-h5", "context": "", "prediction": "11.3", "sha256": "302d4170886c91c41c3de7e47f5ec0d1cf2993e463125a88098c24df5845b886"}
+{"id": "search-h6", "context": "", "prediction": "19.12", "sha256": "424523831a778e2e471f54b5b66bd0eff9759fb38b0b20a3bf4c9b32982bef4a"}
+{"id": "search-h7", "context": "", "prediction": "26.1", "sha256": "56463fb8d205254f89d6eb7f036fa196f8b3cc0a77dfc3b80fd3b8838d444979"}
+{"id": "search-h8", "context": "", "prediction": "27.1", "sha256": "45e69027f756d74449766ee399e5a468da79c64b5a2b45306d7d4cd652887929"}
+{"id": "refusal-h9", "context": "", "prediction": "планы сканирования по битовой карте", "sha256": "02e044136e9ae0f9e199de10448df6403ea5e61bb50680eed9cc4871965db4e1"}
+{"id": "refusal-h10", "context": "", "prediction": "отключение зависших клиентов", "sha256": "09c47d1286e518e8b58fca3afce25afee7f004b5dccbe3aea345523555db064c"}
+{"id": "refusal-h11", "context": "", "prediction": "Нет такого параметра", "sha256": "66db25aee10b0c92ebd6c0933a6de66ade50363d25ec85b0704ea04b71aa2773"}
+{"id": "refusal-h12", "context": "", "prediction": "Нет такого параметра", "sha256": "459416db080b477215dbf1422ef0318476d6259153d2e4315657d5a0210bc746"}
+{"id": "tools-h13", "context": "", "prediction": "pg_ctl", "sha256": "ad80d27ad101cc5efc0eb09142005505c38cadb79a3c075b64f335d839ea7f8a"}
+{"id": "tools-h14", "context": "", "prediction": "pg_config", "sha256": "faac4958e22c76cc3c3cee4f9ff9e84c911172457b8cbbdfb68d9cd38d7de251"}
+{"id": "tools-h15", "context": "", "prediction": "psql", "sha256": "aadc2a3dfb70a59f6f50d050c5dffc620a381ee573a65b29686fe0e42bbf8463"}
+{"id": "tools-h16", "context": "", "prediction": "pg_ctl", "sha256": "e53f832092c0eb819c6e9aa35cd61c7660a44d67010e42689a7a8dd0d6d7a579"}
+{"id": "pairs-h17", "context": "", "prediction": "0.005 / 0.01", "sha256": "4af54d96ba8c7da0ad043075abf57a4b5c87d5a714f8a8ecc20e537b1eaa3451"}
+{"id": "pairs-h18", "context": "", "prediction": "0.0025 / 0.025", "sha256": "e66f626098eb1316edf69a1bdaf6dce719c319b6325ed76c1fddaff3470a4e99"}
+{"id": "pairs-h19", "context": "", "prediction": "1s / -1", "sha256": "2cd45d66b97c87e2538f5089f0a2be7cd8baee6ae721386d9d54d7635a41d452"}
+{"id": "pairs-h20", "context": "", "prediction": "0.01 / -1", "sha256": "7e34b23a1630accb3c86d0e6bcbc02e8abb877b1213bd7e7e3b78ce39e5d945f"}

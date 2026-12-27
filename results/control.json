@@ -1,0 +1,24 @@
+{
+  "holdout": {
+    "acc": {
+      "facts": 0,
+      "search": 1,
+      "refusal": 3,
+      "tools": 3,
+      "pairs": 0
+    },
+    "total": 7,
+    "size": 20
+  },
+  "test": {
+    "acc": {
+      "facts": 4,
+      "search": 2,
+      "refusal": 11,
+      "tools": 7,
+      "pairs": 1
+    },
+    "total": 25,
+    "size": 60
+  }
+}

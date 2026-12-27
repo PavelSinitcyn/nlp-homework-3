@@ -58,18 +58,45 @@ async function explain(btn,i){
 function book(){
  $('page').innerHTML='<h1>База знаний</h1><p class="sub">Русская документация PostgreSQL 17.12 · 3 040 страниц</p><article class="box"><h2>Что входит в поиск</h2><p>В индексе '+info.pages+' страниц и '+info.chunks+' фрагментов. Номера относятся к страницам PDF, а не к печатной нумерации.</p><div class="columns">'+[[448,'Индексы и производительность'],[551,'Администрирование сервера'],[1538,'Команды и утилиты'],[2266,'Системные каталоги']].map(([n,t])=>pdf(n,t)).join('')+'</div></article><article class="box"><h2>Как читать ответы</h2><p>Основной ответ собирается из найденных фрагментов. Для ряда параметров извлекается значение по умолчанию. Если подтверждения нет, уточните запрос. Значения вашей работающей базы могут отличаться.</p><p>Кнопка «Объяснить с Qwen» запускает локальную генерацию. Приложение не подключается к серверу БД и не выполняет SQL.</p></article>'
 }
-async function metrics(){
- $('page').innerHTML='<h1>Бенчмарк</h1><p class="sub">60 тестовых вопросов · 7 систем · 4 варианта ответа</p><div id="scores">Загружаю результаты…</div>';
- try{report=await api('benchmark');if(view!=='eval')return;
+function matrix(title,table,note){
+ if(!table)return '';
  const keys=Object.keys(report.labels);
- $('scores').innerHTML='<section class="box"><h2>Правильные ответы</h2><small>По 12 заданий в каждом наборе. Последняя колонка — доля верных ответов из 60.</small><div class="table"><table><thead><tr><th>Система</th><th>Факты</th><th>Раздел</th><th>Отказы</th><th>Утилиты</th><th>Пары</th><th>Итого</th></tr></thead><tbody>'+
- Object.entries(report.table).map(([k,r])=>'<tr><td>'+esc(report.systems[k])+'</td>'+keys.map(t=>'<td>'+r.acc[t]+'</td>').join('')+'<td>'+(100*r.total/60).toFixed(1)+'%</td></tr>').join('')+'</tbody></table></div><p class="tip">Первые две модели отвечали без документов. В остальных версиях SmolLM2 получает сжатую справку и бонус к оценке варианта при точном извлечении. Эти баллы не оценивают свободный пересказ Qwen.</p></section>'+
+ return '<section class="box"><h2>'+esc(title)+'</h2><small>'+esc(note)+'</small><div class="table"><table><thead><tr><th>Система</th><th>Факты</th><th>Раздел</th><th>Предпосылки</th><th>Утилиты</th><th>Пары</th><th>Итого</th></tr></thead><tbody>'+
+ Object.entries(table).map(([k,r])=>'<tr><td>'+esc(report.systems[k])+'</td>'+keys.map(t=>'<td>'+r.acc[t]+'</td>').join('')+'<td>'+r.total+'/60 · '+(100*r.total/60).toFixed(1)+'%</td></tr>').join('')+'</tbody></table></div></section>'
+}
+function diagnostics(){
+ return '<section class="box"><h2>Поиск и ложные утверждения</h2><small>Hit и Both показывают, сколько раз нужный раздел или оба параметра вошли в первые пять результатов. MRR — средний обратный ранг раздела. Последняя колонка показывает ошибки на шести вымышленных именах.</small><div class="table"><table><thead><tr><th>Система</th><th>Hit@5</th><th>MRR@5</th><th>Both@5</th><th>Ошибки</th></tr></thead><tbody>'+
+ Object.entries(report.table).map(([k,r])=>'<tr><td>'+esc(report.systems[k])+'</td><td>'+(r.hit==null?'—':r.hit+'/12')+'</td><td>'+(r.mrr==null?'—':r.mrr.toFixed(3))+'</td><td>'+(r.both==null?'—':r.both+'/12')+'</td><td>'+r.false+'/6</td></tr>').join('')+'</tbody></table></div></section>'
+}
+async function metrics(){
+ $('page').innerHTML='<h1>Бенчмарк</h1><p class="sub">60 вопросов · 5 наборов по 12 заданий · 7 систем</p><div id="scores">Загружаю результаты…</div>';
+ try{report=await api('benchmark');if(view!=='eval')return;
+ $('scores').innerHTML=matrix('Выбор из четырёх вариантов',report.table,'Первые две модели отвечают без документов. В остальных версиях SmolLM2 получает справку и +6 к логиту буквы при точном совпадении варианта с извлечённым ответом.')+
+ matrix('Qwen со справкой без бонуса',report.extra?.qwen_rag,'Те же вопросы и варианты. Для сравнения используйте строку Qwen2.5 без документов в первой таблице.')+
+ matrix('SmolLM2 со справкой без бонуса',report.extra?.neutral,'После отключения поправки SmolLM2 всегда выбирала A. В этом тесте извлечение и правило выбора определили прирост баллов первой таблицы.')+
+ matrix('Ответы приложения с источниками',report.extra?.answers,'Вопросы отправили без вариантов. Проверили текст по правилам и ссылки на нужные страницы. Для вымышленного имени ожидали отказ. Дополнительный пересказ Qwen в эту проверку не входит.')+
+ diagnostics()+
  '<article class="box"><h2>Проверить отдельные ответы</h2><div class="filters"><select id="sys" aria-label="Система" onchange="inspectRows()">'+opts(report.systems,'graph')+'</select><select id="task" aria-label="Датасет" onchange="inspectRows()">'+opts(report.labels,'facts')+'</select></div><div id="rows"></div></article>';inspectRows()
  }catch(e){if($('scores'))$('scores').textContent=e.message}
 }
 function inspectRows(){
  const sys=$('sys').value,task=$('task').value;
- $('rows').innerHTML=report.details.filter(r=>r.system===sys&&r.id.startsWith(task+'-')).map(r=>'<details><summary class="'+(r.correct?'good':'error')+'">'+(r.correct?'✓ ':'✕ ')+esc(r.question)+'</summary><p>Ответ системы: <b>'+esc(r.result.prediction)+'</b><br>Эталон: <b>'+esc(r.answer)+'</b></p>'+(r.result.context?'<p>Контекст модели: '+esc(r.result.context)+'</p>':'')+r.sources.map(x=>pdf(x.page,x.key+' · '+x.page)).join(' ')+'</details>').join('')
+ const mark=ok=>ok?'✓ ':'✕ ';
+ $('rows').innerHTML=report.details.filter(r=>r.system===sys&&r.id.startsWith(task+'-')).map(r=>'<details><summary class="'+(r.correct?'good':'error')+'">'+mark(r.correct)+esc(r.question)+'</summary><p>Эталон: <b>'+esc(r.answer)+'</b><br>Выбор системы: '+esc(r.result.prediction)+(r.neutral?'<br>Без бонуса · SmolLM2: '+mark(r.neutral.passed)+esc(r.neutral.prediction):'')+'</p>'+
+ (r.qwen_rag?'<p>Qwen со справкой: '+mark(r.qwen_rag.passed)+esc(r.qwen_rag.prediction)+'</p>':'')+
+ '<p>'+r.options.map((x,i)=>'ABCD'[i]+') '+esc(x)).join(' · ')+'</p>'+
+ (info.model&&sys!=='smol'?'<button type="button" class="outline" data-id="'+esc(r.id)+'" data-mode="'+esc(sys)+'" onclick="replay(this)">Запустить Qwen заново</button><p aria-live="polite"></p>':'')+
+ (r.result.context?'<p>Контекст модели: '+esc(r.result.context)+'</p>':'')+
+ (r.answers?'<b>'+mark(r.answers.passed)+'Ответ приложения</b><div class="answer">'+esc(r.answers.answer)+'</div>'+r.answers.used.map(x=>pdf(x.page,x.key+' · '+x.page)).join(' '):'')+
+ (r.sources.length?'<p>Эталонные источники · '+r.sources.map(x=>pdf(x.page,x.key+' · '+x.page)).join(' ')+'</p>':'')+'</details>').join('')
+}
+async function replay(btn){
+ const out=btn.nextElementSibling;
+ btn.disabled=true;out.textContent='Qwen выполняет задание без бонуса. Дождитесь ответа…';
+ try{
+ const r=await api('replay',{id:btn.dataset.id,mode:btn.dataset.mode});
+ out.textContent=(r.correct?'✓ ':'✕ ')+'Новый ответ Qwen: '+r.prediction+(r.context?' · Справка: '+r.context:' · Без документов');
+ }catch(e){out.textContent=e.message}finally{btn.disabled=false}
 }
 window.onhashchange=route;
 api('info').then(x=>{info=x;$('status').textContent=x.pages.toLocaleString('ru')+' страниц в индексе';route()}).catch(e=>$('page').textContent=e.message);

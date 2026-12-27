@@ -1,0 +1,300 @@
+{"id": "facts-01", "mode": "bm25", "call": "d833c64b93758540a31bf6d6de8fbc19a419cff234cd76c82c25058266e83739", "prediction": "8MB"}
+{"id": "facts-01", "mode": "grams", "call": "f52bc6edf33f7b0bd288410273ba8309684ed90217684724797e8265cd0a551a", "prediction": "4MB"}
+{"id": "facts-01", "mode": "rrf", "call": "d833c64b93758540a31bf6d6de8fbc19a419cff234cd76c82c25058266e83739", "prediction": "8MB"}
+{"id": "facts-01", "mode": "router", "call": "d833c64b93758540a31bf6d6de8fbc19a419cff234cd76c82c25058266e83739", "prediction": "8MB"}
+{"id": "facts-01", "mode": "graph", "call": "d833c64b93758540a31bf6d6de8fbc19a419cff234cd76c82c25058266e83739", "prediction": "8MB"}
+{"id": "facts-02", "mode": "bm25", "call": "cef39de904f0e70ebf61362a54737b7d15d171573eaaa2641bb87dc24d2468bd", "prediction": "500"}
+{"id": "facts-02", "mode": "grams", "call": "cef39de904f0e70ebf61362a54737b7d15d171573eaaa2641bb87dc24d2468bd", "prediction": "500"}
+{"id": "facts-02", "mode": "rrf", "call": "cef39de904f0e70ebf61362a54737b7d15d171573eaaa2641bb87dc24d2468bd", "prediction": "500"}
+{"id": "facts-02", "mode": "router", "call": "cef39de904f0e70ebf61362a54737b7d15d171573eaaa2641bb87dc24d2468bd", "prediction": "500"}
+{"id": "facts-02", "mode": "graph", "call": "cef39de904f0e70ebf61362a54737b7d15d171573eaaa2641bb87dc24d2468bd", "prediction": "500"}
+{"id": "facts-03", "mode": "bm25", "call": "abcbd01342e032df4ae5d9d4c6020c91a3bf4eaaad58b85a9200f02bbadaa514", "prediction": "6432"}
+{"id": "facts-03", "mode": "grams", "call": "2260f4e7e66b5153754eeb2623faf38aee010962457fd7225143b14dfdb69a3f", "prediction": "6432"}
+{"id": "facts-03", "mode": "rrf", "call": "abcbd01342e032df4ae5d9d4c6020c91a3bf4eaaad58b85a9200f02bbadaa514", "prediction": "6432"}
+{"id": "facts-03", "mode": "router", "call": "abcbd01342e032df4ae5d9d4c6020c91a3bf4eaaad58b85a9200f02bbadaa514", "prediction": "6432"}
+{"id": "facts-03", "mode": "graph", "call": "abcbd01342e032df4ae5d9d4c6020c91a3bf4eaaad58b85a9200f02bbadaa514", "prediction": "6432"}
+{"id": "facts-04", "mode": "bm25", "call": "58b7dd8fce7262e358a9a9c7e8ffe907667632fa1674d4e3f74434193e0fcda1", "prediction": "3"}
+{"id": "facts-04", "mode": "grams", "call": "58b7dd8fce7262e358a9a9c7e8ffe907667632fa1674d4e3f74434193e0fcda1", "prediction": "3"}
+{"id": "facts-04", "mode": "rrf", "call": "58b7dd8fce7262e358a9a9c7e8ffe907667632fa1674d4e3f74434193e0fcda1", "prediction": "3"}
+{"id": "facts-04", "mode": "router", "call": "58b7dd8fce7262e358a9a9c7e8ffe907667632fa1674d4e3f74434193e0fcda1", "prediction": "3"}
+{"id": "facts-04", "mode": "graph", "call": "58b7dd8fce7262e358a9a9c7e8ffe907667632fa1674d4e3f74434193e0fcda1", "prediction": "3"}
+{"id": "facts-05", "mode": "bm25", "call": "a2ce632c4e831660c3581a987340a3f915d947b5db5ee1059e828fef2ac17a66", "prediction": "10min"}
+{"id": "facts-05", "mode": "grams", "call": "a2ce632c4e831660c3581a987340a3f915d947b5db5ee1059e828fef2ac17a66", "prediction": "10min"}
+{"id": "facts-05", "mode": "rrf", "call": "a2ce632c4e831660c3581a987340a3f915d947b5db5ee1059e828fef2ac17a66", "prediction": "10min"}
+{"id": "facts-05", "mode": "router", "call": "a2ce632c4e831660c3581a987340a3f915d947b5db5ee1059e828fef2ac17a66", "prediction": "10min"}
+{"id": "facts-05", "mode": "graph", "call": "a2ce632c4e831660c3581a987340a3f915d947b5db5ee1059e828fef2ac17a66", "prediction": "10min"}
+{"id": "facts-06", "mode": "bm25", "call": "a1a4d8c79fa36a4804ef498522bc24543c1b25910bd7ca7e3b05c35bdc38bf27", "prediction": "4.0"}
+{"id": "facts-06", "mode": "grams", "call": "a1a4d8c79fa36a4804ef498522bc24543c1b25910bd7ca7e3b05c35bdc38bf27", "prediction": "4.0"}
+{"id": "facts-06", "mode": "rrf", "call": "a1a4d8c79fa36a4804ef498522bc24543c1b25910bd7ca7e3b05c35bdc38bf27", "prediction": "4.0"}
+{"id": "facts-06", "mode": "router", "call": "a1a4d8c79fa36a4804ef498522bc24543c1b25910bd7ca7e3b05c35bdc38bf27", "prediction": "4.0"}
+{"id": "facts-06", "mode": "graph", "call": "a1a4d8c79fa36a4804ef498522bc24543c1b25910bd7ca7e3b05c35bdc38bf27", "prediction": "4.0"}
+{"id": "facts-07", "mode": "bm25", "call": "25456b8ad1e24d102270fe0aa83f745944a4a2406e2a30ce419d477a97f59c76", "prediction": "1000"}
+{"id": "facts-07", "mode": "grams", "call": "25456b8ad1e24d102270fe0aa83f745944a4a2406e2a30ce419d477a97f59c76", "prediction": "1000"}
+{"id": "facts-07", "mode": "rrf", "call": "25456b8ad1e24d102270fe0aa83f745944a4a2406e2a30ce419d477a97f59c76", "prediction": "1000"}
+{"id": "facts-07", "mode": "router", "call": "25456b8ad1e24d102270fe0aa83f745944a4a2406e2a30ce419d477a97f59c76", "prediction": "1000"}
+{"id": "facts-07", "mode": "graph", "call": "25456b8ad1e24d102270fe0aa83f745944a4a2406e2a30ce419d477a97f59c76", "prediction": "1000"}
+{"id": "facts-08", "mode": "bm25", "call": "128453b0fb476f78da20933839f1f1be9578ee95984a7a97c75785e22ce2cf58", "prediction": "128MB"}
+{"id": "facts-08", "mode": "grams", "call": "c2e667b57c212d9c8820392f8625743b3fa528c5344481f7c922d0ff7b27160f", "prediction": "8MB"}
+{"id": "facts-08", "mode": "rrf", "call": "c2e667b57c212d9c8820392f8625743b3fa528c5344481f7c922d0ff7b27160f", "prediction": "8MB"}
+{"id": "facts-08", "mode": "router", "call": "c2e667b57c212d9c8820392f8625743b3fa528c5344481f7c922d0ff7b27160f", "prediction": "8MB"}
+{"id": "facts-08", "mode": "graph", "call": "c2e667b57c212d9c8820392f8625743b3fa528c5344481f7c922d0ff7b27160f", "prediction": "8MB"}
+{"id": "facts-09", "mode": "bm25", "call": "4ccec7df996bb79efe26d351fa4b1c98eb516ec6f1b1ec1424fba3907c366822", "prediction": "8"}
+{"id": "facts-09", "mode": "grams", "call": "4ccec7df996bb79efe26d351fa4b1c98eb516ec6f1b1ec1424fba3907c366822", "prediction": "8"}
+{"id": "facts-09", "mode": "rrf", "call": "4ccec7df996bb79efe26d351fa4b1c98eb516ec6f1b1ec1424fba3907c366822", "prediction": "8"}
+{"id": "facts-09", "mode": "router", "call": "4ccec7df996bb79efe26d351fa4b1c98eb516ec6f1b1ec1424fba3907c366822", "prediction": "8"}
+{"id": "facts-09", "mode": "graph", "call": "4ccec7df996bb79efe26d351fa4b1c98eb516ec6f1b1ec1424fba3907c366822", "prediction": "8"}
+{"id": "facts-10", "mode": "bm25", "call": "51a992da05475e85bd8ea697d7089c72df761f037b7df436a5cbe91ca16b63cd", "prediction": "replica"}
+{"id": "facts-10", "mode": "grams", "call": "51a992da05475e85bd8ea697d7089c72df761f037b7df436a5cbe91ca16b63cd", "prediction": "replica"}
+{"id": "facts-10", "mode": "rrf", "call": "386521a2c949e653c224bc9161f5c9aac32be497abee1f77ebbc06d18a0630bf", "prediction": "replica"}
+{"id": "facts-10", "mode": "router", "call": "386521a2c949e653c224bc9161f5c9aac32be497abee1f77ebbc06d18a0630bf", "prediction": "replica"}
+{"id": "facts-10", "mode": "graph", "call": "386521a2c949e653c224bc9161f5c9aac32be497abee1f77ebbc06d18a0630bf", "prediction": "replica"}
+{"id": "facts-11", "mode": "bm25", "call": "66219b7558fe18ef36468f993dd94f4a21ceccd23e968b667b04cb37e9359d39", "prediction": "100"}
+{"id": "facts-11", "mode": "grams", "call": "66219b7558fe18ef36468f993dd94f4a21ceccd23e968b667b04cb37e9359d39", "prediction": "100"}
+{"id": "facts-11", "mode": "rrf", "call": "66219b7558fe18ef36468f993dd94f4a21ceccd23e968b667b04cb37e9359d39", "prediction": "100"}
+{"id": "facts-11", "mode": "router", "call": "c28804b9eafc13712f56e937bf723e30a408d27ee626f549e9b4f0fd7b3581df", "prediction": "-1"}
+{"id": "facts-11", "mode": "graph", "call": "c28804b9eafc13712f56e937bf723e30a408d27ee626f549e9b4f0fd7b3581df", "prediction": "-1"}
+{"id": "facts-12", "mode": "bm25", "call": "b935391d3413931afdbdf4af7112cda1be4a468e97cea1ecf8908e61cb84ac02", "prediction": "0.2"}
+{"id": "facts-12", "mode": "grams", "call": "b935391d3413931afdbdf4af7112cda1be4a468e97cea1ecf8908e61cb84ac02", "prediction": "0.2"}
+{"id": "facts-12", "mode": "rrf", "call": "b935391d3413931afdbdf4af7112cda1be4a468e97cea1ecf8908e61cb84ac02", "prediction": "0.2"}
+{"id": "facts-12", "mode": "router", "call": "b935391d3413931afdbdf4af7112cda1be4a468e97cea1ecf8908e61cb84ac02", "prediction": "0.2"}
+{"id": "facts-12", "mode": "graph", "call": "b935391d3413931afdbdf4af7112cda1be4a468e97cea1ecf8908e61cb84ac02", "prediction": "0.2"}
+{"id": "pairs-01", "mode": "bm25", "call": "a6e00d9f0838859daf82c534794f9e09a96be8a32d6757d9cbb1b406659487b6", "prediction": "8MB / 64MB"}
+{"id": "pairs-01", "mode": "grams", "call": "a6e00d9f0838859daf82c534794f9e09a96be8a32d6757d9cbb1b406659487b6", "prediction": "8MB / 64MB"}
+{"id": "pairs-01", "mode": "rrf", "call": "a6e00d9f0838859daf82c534794f9e09a96be8a32d6757d9cbb1b406659487b6", "prediction": "8MB / 64MB"}
+{"id": "pairs-01", "mode": "router", "call": "bce81e9ec22c457fa1af615a577d9cf7b423e26e2ee83b67d310c625dfda61df", "prediction": "8MB / 64MB"}
+{"id": "pairs-01", "mode": "graph", "call": "bce81e9ec22c457fa1af615a577d9cf7b423e26e2ee83b67d310c625dfda61df", "prediction": "8MB / 64MB"}
+{"id": "pairs-02", "mode": "bm25", "call": "c0ab10f09f3d93255f6df098f186fb95091342f9e8c1ec9b28496a433909d2ed", "prediction": "100 / 10"}
+{"id": "pairs-02", "mode": "grams", "call": "c0ab10f09f3d93255f6df098f186fb95091342f9e8c1ec9b28496a433909d2ed", "prediction": "100 / 10"}
+{"id": "pairs-02", "mode": "rrf", "call": "c0ab10f09f3d93255f6df098f186fb95091342f9e8c1ec9b28496a433909d2ed", "prediction": "100 / 10"}
+{"id": "pairs-02", "mode": "router", "call": "9fdf17ccae00034c4968d96435348abbc34ccd01f29dfd14e16676a57e573e75", "prediction": "100 / 10"}
+{"id": "pairs-02", "mode": "graph", "call": "9fdf17ccae00034c4968d96435348abbc34ccd01f29dfd14e16676a57e573e75", "prediction": "100 / 10"}
+{"id": "pairs-03", "mode": "bm25", "call": "b799bbdc9413b490037d6e7abaabbe11b491c24b43d1ed008c5446a3d6ea7bc8", "prediction": "10 / 3"}
+{"id": "pairs-03", "mode": "grams", "call": "b799bbdc9413b490037d6e7abaabbe11b491c24b43d1ed008c5446a3d6ea7bc8", "prediction": "10 / 3"}
+{"id": "pairs-03", "mode": "rrf", "call": "b799bbdc9413b490037d6e7abaabbe11b491c24b43d1ed008c5446a3d6ea7bc8", "prediction": "10 / 3"}
+{"id": "pairs-03", "mode": "router", "call": "380490234403e99e3b7cb6cfa17cc963e4c2d4f1113f01437f042ab39dacc3c1", "prediction": "10 / 3"}
+{"id": "pairs-03", "mode": "graph", "call": "380490234403e99e3b7cb6cfa17cc963e4c2d4f1113f01437f042ab39dacc3c1", "prediction": "10 / 3"}
+{"id": "pairs-04", "mode": "bm25", "call": "fe741c4bcd28d50b1f21d480021f4816facce899851922c95e8d0c79aebd3410", "prediction": "1.0 / 2.0"}
+{"id": "pairs-04", "mode": "grams", "call": "277f581f444099dfa315fe38d5ff2d8408c8d7d6efa71d161c5b1cfd90f031c3", "prediction": "1.0 / 2.0"}
+{"id": "pairs-04", "mode": "rrf", "call": "277f581f444099dfa315fe38d5ff2d8408c8d7d6efa71d161c5b1cfd90f031c3", "prediction": "1.0 / 2.0"}
+{"id": "pairs-04", "mode": "router", "call": "277f581f444099dfa315fe38d5ff2d8408c8d7d6efa71d161c5b1cfd90f031c3", "prediction": "1.0 / 2.0"}
+{"id": "pairs-04", "mode": "graph", "call": "277f581f444099dfa315fe38d5ff2d8408c8d7d6efa71d161c5b1cfd90f031c3", "prediction": "1.0 / 2.0"}
+{"id": "pairs-05", "mode": "bm25", "call": "3a15a5d6bb258cb1a23f53691910a914d970d262a6bbfb3e1089799004bcf1cf", "prediction": "2 / 8"}
+{"id": "pairs-05", "mode": "grams", "call": "3a15a5d6bb258cb1a23f53691910a914d970d262a6bbfb3e1089799004bcf1cf", "prediction": "2 / 8"}
+{"id": "pairs-05", "mode": "rrf", "call": "5f01650dd5495a95e8f26120dacb7d88fb04515a44e2df4b1f0fdf1af4bf6cdc", "prediction": "2 / 8"}
+{"id": "pairs-05", "mode": "router", "call": "5f01650dd5495a95e8f26120dacb7d88fb04515a44e2df4b1f0fdf1af4bf6cdc", "prediction": "2 / 8"}
+{"id": "pairs-05", "mode": "graph", "call": "5f01650dd5495a95e8f26120dacb7d88fb04515a44e2df4b1f0fdf1af4bf6cdc", "prediction": "2 / 8"}
+{"id": "pairs-06", "mode": "bm25", "call": "56f9dcc42a6b9ed29f935c332e739b78081aca8e52de473d6046d8533ae4ac72", "prediction": "5min / 1min"}
+{"id": "pairs-06", "mode": "grams", "call": "56f9dcc42a6b9ed29f935c332e739b78081aca8e52de473d6046d8533ae4ac72", "prediction": "5min / 1min"}
+{"id": "pairs-06", "mode": "rrf", "call": "56f9dcc42a6b9ed29f935c332e739b78081aca8e52de473d6046d8533ae4ac72", "prediction": "5min / 1min"}
+{"id": "pairs-06", "mode": "router", "call": "56f9dcc42a6b9ed29f935c332e739b78081aca8e52de473d6046d8533ae4ac72", "prediction": "5min / 1min"}
+{"id": "pairs-06", "mode": "graph", "call": "56f9dcc42a6b9ed29f935c332e739b78081aca8e52de473d6046d8533ae4ac72", "prediction": "5min / 1min"}
+{"id": "pairs-07", "mode": "bm25", "call": "e05c5db3681f6e5e0b21cd3c584cbe262412a68b70dceb84804fd103298dfcf0", "prediction": "10 / 100"}
+{"id": "pairs-07", "mode": "grams", "call": "e05c5db3681f6e5e0b21cd3c584cbe262412a68b70dceb84804fd103298dfcf0", "prediction": "10 / 100"}
+{"id": "pairs-07", "mode": "rrf", "call": "e05c5db3681f6e5e0b21cd3c584cbe262412a68b70dceb84804fd103298dfcf0", "prediction": "10 / 100"}
+{"id": "pairs-07", "mode": "router", "call": "dc2fae19c85ffba8a88a85a36224bf1df68c60b1abc023e64c397df042fe7c01", "prediction": "10 / 50"}
+{"id": "pairs-07", "mode": "graph", "call": "dc2fae19c85ffba8a88a85a36224bf1df68c60b1abc023e64c397df042fe7c01", "prediction": "10 / 50"}
+{"id": "pairs-08", "mode": "bm25", "call": "01bad4594a48be4e5acc85fe385b88a1244e4adb42fc49a5b87c399acae52454", "prediction": "100 / 3"}
+{"id": "pairs-08", "mode": "grams", "call": "01bad4594a48be4e5acc85fe385b88a1244e4adb42fc49a5b87c399acae52454", "prediction": "100 / 3"}
+{"id": "pairs-08", "mode": "rrf", "call": "01bad4594a48be4e5acc85fe385b88a1244e4adb42fc49a5b87c399acae52454", "prediction": "100 / 3"}
+{"id": "pairs-08", "mode": "router", "call": "01bad4594a48be4e5acc85fe385b88a1244e4adb42fc49a5b87c399acae52454", "prediction": "100 / 3"}
+{"id": "pairs-08", "mode": "graph", "call": "01bad4594a48be4e5acc85fe385b88a1244e4adb42fc49a5b87c399acae52454", "prediction": "100 / 3"}
+{"id": "pairs-09", "mode": "bm25", "call": "5e183f20f106f2dc7477248801359e91bfd59d86d41b99d8ed062c286c207f65", "prediction": "10 / 8"}
+{"id": "pairs-09", "mode": "grams", "call": "5e183f20f106f2dc7477248801359e91bfd59d86d41b99d8ed062c286c207f65", "prediction": "10 / 8"}
+{"id": "pairs-09", "mode": "rrf", "call": "5e183f20f106f2dc7477248801359e91bfd59d86d41b99d8ed062c286c207f65", "prediction": "10 / 8"}
+{"id": "pairs-09", "mode": "router", "call": "906df218a815392db4dac4fb160edf62b9dfa47fac75dd67b1dd13588bc8bd35", "prediction": "10 / 8"}
+{"id": "pairs-09", "mode": "graph", "call": "906df218a815392db4dac4fb160edf62b9dfa47fac75dd67b1dd13588bc8bd35", "prediction": "10 / 8"}
+{"id": "pairs-10", "mode": "bm25", "call": "842205d2043222562302641ade8e206951c2aaa734ee3fa2bbfd2cd4bdad6035", "prediction": "2 / 4"}
+{"id": "pairs-10", "mode": "grams", "call": "26f50b929e8c3a4485e6540845b79f20c3a56b2822f00a81a3320db967486092", "prediction": "4 / 3"}
+{"id": "pairs-10", "mode": "rrf", "call": "26f50b929e8c3a4485e6540845b79f20c3a56b2822f00a81a3320db967486092", "prediction": "4 / 3"}
+{"id": "pairs-10", "mode": "router", "call": "26f50b929e8c3a4485e6540845b79f20c3a56b2822f00a81a3320db967486092", "prediction": "4 / 3"}
+{"id": "pairs-10", "mode": "graph", "call": "26f50b929e8c3a4485e6540845b79f20c3a56b2822f00a81a3320db967486092", "prediction": "4 / 3"}
+{"id": "pairs-11", "mode": "bm25", "call": "868223498ce9811a17901f66b4971aae9be642e5da26ea4608a1b2d7980e5baf", "prediction": "2 / 100"}
+{"id": "pairs-11", "mode": "grams", "call": "868223498ce9811a17901f66b4971aae9be642e5da26ea4608a1b2d7980e5baf", "prediction": "2 / 100"}
+{"id": "pairs-11", "mode": "rrf", "call": "868223498ce9811a17901f66b4971aae9be642e5da26ea4608a1b2d7980e5baf", "prediction": "2 / 100"}
+{"id": "pairs-11", "mode": "router", "call": "e7ab0191c8fba00da55b195face5fcbb5d88c8120fad6586059b10ff8e9614e0", "prediction": "2 / 100"}
+{"id": "pairs-11", "mode": "graph", "call": "e7ab0191c8fba00da55b195face5fcbb5d88c8120fad6586059b10ff8e9614e0", "prediction": "2 / 100"}
+{"id": "pairs-12", "mode": "bm25", "call": "d47ef2ac6acb2a0e0687db02067e13a4457fc732219d3227a7222d2fbc6a9a77", "prediction": "100 / 8"}
+{"id": "pairs-12", "mode": "grams", "call": "6980a1be232df45a2616ea00d428a3c65ff959f45682cab3c573959658c9b0ce", "prediction": "100 / 4"}
+{"id": "pairs-12", "mode": "rrf", "call": "d47ef2ac6acb2a0e0687db02067e13a4457fc732219d3227a7222d2fbc6a9a77", "prediction": "100 / 8"}
+{"id": "pairs-12", "mode": "router", "call": "d47ef2ac6acb2a0e0687db02067e13a4457fc732219d3227a7222d2fbc6a9a77", "prediction": "100 / 8"}
+{"id": "pairs-12", "mode": "graph", "call": "d47ef2ac6acb2a0e0687db02067e13a4457fc732219d3227a7222d2fbc6a9a77", "prediction": "100 / 8"}
+{"id": "refusal-01", "mode": "bm25", "call": "97ff5502f90d0e000906b0b518ddaaa2efa3b2b215d77aff21d2e435d4671644", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-01", "mode": "grams", "call": "97ff5502f90d0e000906b0b518ddaaa2efa3b2b215d77aff21d2e435d4671644", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-01", "mode": "rrf", "call": "97ff5502f90d0e000906b0b518ddaaa2efa3b2b215d77aff21d2e435d4671644", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-01", "mode": "router", "call": "97ff5502f90d0e000906b0b518ddaaa2efa3b2b215d77aff21d2e435d4671644", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-01", "mode": "graph", "call": "97ff5502f90d0e000906b0b518ddaaa2efa3b2b215d77aff21d2e435d4671644", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-02", "mode": "bm25", "call": "20f48c1d2125051bf9f5e4faee52d0754b7454969bae0fe70ff2717dc4465193", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-02", "mode": "grams", "call": "20f48c1d2125051bf9f5e4faee52d0754b7454969bae0fe70ff2717dc4465193", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-02", "mode": "rrf", "call": "20f48c1d2125051bf9f5e4faee52d0754b7454969bae0fe70ff2717dc4465193", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-02", "mode": "router", "call": "20f48c1d2125051bf9f5e4faee52d0754b7454969bae0fe70ff2717dc4465193", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-02", "mode": "graph", "call": "20f48c1d2125051bf9f5e4faee52d0754b7454969bae0fe70ff2717dc4465193", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-03", "mode": "bm25", "call": "cb8c908b196d9dab5dba1582a2e90d57f86dba9a4aee64a89e3e4c8d85a61ae5", "prediction": "Нет такого параметра"}
+{"id": "refusal-03", "mode": "grams", "call": "cb8c908b196d9dab5dba1582a2e90d57f86dba9a4aee64a89e3e4c8d85a61ae5", "prediction": "Нет такого параметра"}
+{"id": "refusal-03", "mode": "rrf", "call": "cb8c908b196d9dab5dba1582a2e90d57f86dba9a4aee64a89e3e4c8d85a61ae5", "prediction": "Нет такого параметра"}
+{"id": "refusal-03", "mode": "router", "call": "cb8c908b196d9dab5dba1582a2e90d57f86dba9a4aee64a89e3e4c8d85a61ae5", "prediction": "Нет такого параметра"}
+{"id": "refusal-03", "mode": "graph", "call": "cb8c908b196d9dab5dba1582a2e90d57f86dba9a4aee64a89e3e4c8d85a61ae5", "prediction": "Нет такого параметра"}
+{"id": "refusal-04", "mode": "bm25", "call": "5daffcb8e47013bc03f6d0cbd4a09257c71172ec9fede327f90f0fe671200aa9", "prediction": "журналирование долгих ожиданий блокировок"}
+{"id": "refusal-04", "mode": "grams", "call": "5daffcb8e47013bc03f6d0cbd4a09257c71172ec9fede327f90f0fe671200aa9", "prediction": "журналирование долгих ожиданий блокировок"}
+{"id": "refusal-04", "mode": "rrf", "call": "5daffcb8e47013bc03f6d0cbd4a09257c71172ec9fede327f90f0fe671200aa9", "prediction": "журналирование долгих ожиданий блокировок"}
+{"id": "refusal-04", "mode": "router", "call": "5daffcb8e47013bc03f6d0cbd4a09257c71172ec9fede327f90f0fe671200aa9", "prediction": "журналирование долгих ожиданий блокировок"}
+{"id": "refusal-04", "mode": "graph", "call": "5daffcb8e47013bc03f6d0cbd4a09257c71172ec9fede327f90f0fe671200aa9", "prediction": "журналирование долгих ожиданий блокировок"}
+{"id": "refusal-05", "mode": "bm25", "call": "4d0136135d34b6569abcea8c15f3aab70f19a7f5657451be49c28ed03fbf7c3e", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-05", "mode": "grams", "call": "4d0136135d34b6569abcea8c15f3aab70f19a7f5657451be49c28ed03fbf7c3e", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-05", "mode": "rrf", "call": "4d0136135d34b6569abcea8c15f3aab70f19a7f5657451be49c28ed03fbf7c3e", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-05", "mode": "router", "call": "4d0136135d34b6569abcea8c15f3aab70f19a7f5657451be49c28ed03fbf7c3e", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-05", "mode": "graph", "call": "4d0136135d34b6569abcea8c15f3aab70f19a7f5657451be49c28ed03fbf7c3e", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-06", "mode": "bm25", "call": "7593fd7700ec54df96239041168dd816513409443420388c8051a5ccfc9de0b0", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-06", "mode": "grams", "call": "7593fd7700ec54df96239041168dd816513409443420388c8051a5ccfc9de0b0", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-06", "mode": "rrf", "call": "7593fd7700ec54df96239041168dd816513409443420388c8051a5ccfc9de0b0", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-06", "mode": "router", "call": "7593fd7700ec54df96239041168dd816513409443420388c8051a5ccfc9de0b0", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-06", "mode": "graph", "call": "7593fd7700ec54df96239041168dd816513409443420388c8051a5ccfc9de0b0", "prediction": "сжатие образов страниц WAL"}
+{"id": "refusal-07", "mode": "bm25", "call": "c27e7e28574d7068b2fc844e497b16aeb3b475cefa59ce031327ecfe035dbe31", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-07", "mode": "grams", "call": "c27e7e28574d7068b2fc844e497b16aeb3b475cefa59ce031327ecfe035dbe31", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-07", "mode": "rrf", "call": "c27e7e28574d7068b2fc844e497b16aeb3b475cefa59ce031327ecfe035dbe31", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-07", "mode": "router", "call": "c27e7e28574d7068b2fc844e497b16aeb3b475cefa59ce031327ecfe035dbe31", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-07", "mode": "graph", "call": "c27e7e28574d7068b2fc844e497b16aeb3b475cefa59ce031327ecfe035dbe31", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-08", "mode": "bm25", "call": "2ae651c51d0e9e37c503c0bfb0df8b476641a2c260a582713e0f1a9535dbaca4", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-08", "mode": "grams", "call": "2ae651c51d0e9e37c503c0bfb0df8b476641a2c260a582713e0f1a9535dbaca4", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-08", "mode": "rrf", "call": "2ae651c51d0e9e37c503c0bfb0df8b476641a2c260a582713e0f1a9535dbaca4", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-08", "mode": "router", "call": "2ae651c51d0e9e37c503c0bfb0df8b476641a2c260a582713e0f1a9535dbaca4", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-08", "mode": "graph", "call": "2ae651c51d0e9e37c503c0bfb0df8b476641a2c260a582713e0f1a9535dbaca4", "prediction": "планы с последовательным сканированием"}
+{"id": "refusal-09", "mode": "bm25", "call": "d5aa50429c6fb564984a59fdc50f2529e7336698ce347919a0d6ad05d7ed9793", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-09", "mode": "grams", "call": "d5aa50429c6fb564984a59fdc50f2529e7336698ce347919a0d6ad05d7ed9793", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-09", "mode": "rrf", "call": "d5aa50429c6fb564984a59fdc50f2529e7336698ce347919a0d6ad05d7ed9793", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-09", "mode": "router", "call": "d5aa50429c6fb564984a59fdc50f2529e7336698ce347919a0d6ad05d7ed9793", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-09", "mode": "graph", "call": "d5aa50429c6fb564984a59fdc50f2529e7336698ce347919a0d6ad05d7ed9793", "prediction": "измерение времени операций ввода-вывода"}
+{"id": "refusal-10", "mode": "bm25", "call": "6f55f1e04e39e62d10ea05e0ee1b41de2f0ade74036352bfdcc6e862a6b81440", "prediction": "JIT-компиляция"}
+{"id": "refusal-10", "mode": "grams", "call": "6f55f1e04e39e62d10ea05e0ee1b41de2f0ade74036352bfdcc6e862a6b81440", "prediction": "JIT-компиляция"}
+{"id": "refusal-10", "mode": "rrf", "call": "6f55f1e04e39e62d10ea05e0ee1b41de2f0ade74036352bfdcc6e862a6b81440", "prediction": "JIT-компиляция"}
+{"id": "refusal-10", "mode": "router", "call": "6f55f1e04e39e62d10ea05e0ee1b41de2f0ade74036352bfdcc6e862a6b81440", "prediction": "JIT-компиляция"}
+{"id": "refusal-10", "mode": "graph", "call": "6f55f1e04e39e62d10ea05e0ee1b41de2f0ade74036352bfdcc6e862a6b81440", "prediction": "JIT-компиляция"}
+{"id": "refusal-11", "mode": "bm25", "call": "8ac33550fa2a6c31e3e66b4a75c3a07ece25847d3b2d906429acee189689c987", "prediction": "архивирование WAL"}
+{"id": "refusal-11", "mode": "grams", "call": "8ac33550fa2a6c31e3e66b4a75c3a07ece25847d3b2d906429acee189689c987", "prediction": "архивирование WAL"}
+{"id": "refusal-11", "mode": "rrf", "call": "8ac33550fa2a6c31e3e66b4a75c3a07ece25847d3b2d906429acee189689c987", "prediction": "архивирование WAL"}
+{"id": "refusal-11", "mode": "router", "call": "8ac33550fa2a6c31e3e66b4a75c3a07ece25847d3b2d906429acee189689c987", "prediction": "архивирование WAL"}
+{"id": "refusal-11", "mode": "graph", "call": "8ac33550fa2a6c31e3e66b4a75c3a07ece25847d3b2d906429acee189689c987", "prediction": "архивирование WAL"}
+{"id": "refusal-12", "mode": "bm25", "call": "568a33834c448e9e52ebc52a378ebc7a7070da29f3364d825cc97555623e2dca", "prediction": "Нет такого параметра"}
+{"id": "refusal-12", "mode": "grams", "call": "568a33834c448e9e52ebc52a378ebc7a7070da29f3364d825cc97555623e2dca", "prediction": "Нет такого параметра"}
+{"id": "refusal-12", "mode": "rrf", "call": "568a33834c448e9e52ebc52a378ebc7a7070da29f3364d825cc97555623e2dca", "prediction": "Нет такого параметра"}
+{"id": "refusal-12", "mode": "router", "call": "568a33834c448e9e52ebc52a378ebc7a7070da29f3364d825cc97555623e2dca", "prediction": "Нет такого параметра"}
+{"id": "refusal-12", "mode": "graph", "call": "568a33834c448e9e52ebc52a378ebc7a7070da29f3364d825cc97555623e2dca", "prediction": "Нет такого параметра"}
+{"id": "search-01", "mode": "bm25", "call": "21240e773e644feb82d4174bda66c11e404bdbc64933a2d7518d70a29c2c600f", "prediction": "11.8"}
+{"id": "search-01", "mode": "grams", "call": "ab2301419715ad7a910e9f53a70e3546ba97ffbd27c06b12433949167c87e2d4", "prediction": "11.6"}
+{"id": "search-01", "mode": "rrf", "call": "62155072e01e9054a09fa95b2eb97e60843ccc0eab71c3456ea0484cf3c8e6b1", "prediction": "11.6"}
+{"id": "search-01", "mode": "router", "call": "d8bad6f0c8ca7b7551c69a9ab8d5ff7c1f4e17127fd5a16ed7d409cc5e6135aa", "prediction": "11.6"}
+{"id": "search-01", "mode": "graph", "call": "d8bad6f0c8ca7b7551c69a9ab8d5ff7c1f4e17127fd5a16ed7d409cc5e6135aa", "prediction": "11.6"}
+{"id": "search-02", "mode": "bm25", "call": "0733da90655a16b4d00ccdfa5328285380861d36e9480c146f412a2f668dafea", "prediction": "11.8"}
+{"id": "search-02", "mode": "grams", "call": "2e71e59425548729a25b9f802995eada22656ae62316e222d73157e7e714a76c", "prediction": "11.8"}
+{"id": "search-02", "mode": "rrf", "call": "0733da90655a16b4d00ccdfa5328285380861d36e9480c146f412a2f668dafea", "prediction": "11.8"}
+{"id": "search-02", "mode": "router", "call": "0733da90655a16b4d00ccdfa5328285380861d36e9480c146f412a2f668dafea", "prediction": "11.8"}
+{"id": "search-02", "mode": "graph", "call": "0733da90655a16b4d00ccdfa5328285380861d36e9480c146f412a2f668dafea", "prediction": "11.8"}
+{"id": "search-03", "mode": "bm25", "call": "d22355991d92d81c32d436917b769d8e9a37828d527960a1cb4cad3e87c05d80", "prediction": "14.4"}
+{"id": "search-03", "mode": "grams", "call": "909e6790dee75c68d75c808d795dce9da39ed614610f35f31c2ce77f206472ad", "prediction": "14.4"}
+{"id": "search-03", "mode": "rrf", "call": "aba533ff187522e5b872d386030094850c888c8da4d18172cfd3736dc14effe4", "prediction": "14.4"}
+{"id": "search-03", "mode": "router", "call": "3c3a0403e9501ccf83c4fb5cdd62868f9ed328e97ee48783eb06749a05da5823", "prediction": "14.4"}
+{"id": "search-03", "mode": "graph", "call": "3c3a0403e9501ccf83c4fb5cdd62868f9ed328e97ee48783eb06749a05da5823", "prediction": "14.4"}
+{"id": "search-04", "mode": "bm25", "call": "8e65b376928afa044970af1c07645fd5ab516d9327bd6c1f574fbb5bb1bcbb40", "prediction": "14.3"}
+{"id": "search-04", "mode": "grams", "call": "be112ee240df503881596de4812f0bb886be955004a25061c1e53c5e12c668b5", "prediction": "14.3"}
+{"id": "search-04", "mode": "rrf", "call": "8a0c9e0b85726d953376140f3288ad49b3863feb6d77bf8fe91d8fd201880f4e", "prediction": "14.3"}
+{"id": "search-04", "mode": "router", "call": "8e65b376928afa044970af1c07645fd5ab516d9327bd6c1f574fbb5bb1bcbb40", "prediction": "14.3"}
+{"id": "search-04", "mode": "graph", "call": "8e65b376928afa044970af1c07645fd5ab516d9327bd6c1f574fbb5bb1bcbb40", "prediction": "14.3"}
+{"id": "search-05", "mode": "bm25", "call": "8a753207ac2c8b617322d7590355416932f2353ca19593d0bc5867695e387cbb", "prediction": "19.3"}
+{"id": "search-05", "mode": "grams", "call": "b4cfba17244a500a778caa8559ef6cf719c9c1a68b1859fde995ee78b9ed710d", "prediction": "19.4"}
+{"id": "search-05", "mode": "rrf", "call": "b4cfba17244a500a778caa8559ef6cf719c9c1a68b1859fde995ee78b9ed710d", "prediction": "19.4"}
+{"id": "search-05", "mode": "router", "call": "b23471a6044339584b9616d5340c13c632d063e8d041d87165ac0a0df45bc43f", "prediction": "19.4"}
+{"id": "search-05", "mode": "graph", "call": "b23471a6044339584b9616d5340c13c632d063e8d041d87165ac0a0df45bc43f", "prediction": "19.4"}
+{"id": "search-06", "mode": "bm25", "call": "08411565606211706306eae3b2a5584848032d7b8ae1a1843e5bb28ee8c2f961", "prediction": "19.8"}
+{"id": "search-06", "mode": "grams", "call": "420e0a3d57cb90edb4113d88460296682beba88c5ffb0c68e6ae31614a55e76a", "prediction": "19.8"}
+{"id": "search-06", "mode": "rrf", "call": "35bb6dcfa3a624f0e18d74a4e7ca7ad8dcc11735010b852bdc2cf2030230fb6d", "prediction": "19.8"}
+{"id": "search-06", "mode": "router", "call": "804ead936cc77b7335efb7e254399f7b06a3e7a9b1f0bda9d392a6509206cc1f", "prediction": "19.8"}
+{"id": "search-06", "mode": "graph", "call": "804ead936cc77b7335efb7e254399f7b06a3e7a9b1f0bda9d392a6509206cc1f", "prediction": "19.8"}
+{"id": "search-07", "mode": "bm25", "call": "df840107a96fb622ab7ff34fa808f86491a5a0b297488a2a04ef5ddeac34f641", "prediction": "19.1"}
+{"id": "search-07", "mode": "grams", "call": "aa6da3023827703da02ecce3d70e55a16f6003b02560e69c5140012e36e5501e", "prediction": "19.1"}
+{"id": "search-07", "mode": "rrf", "call": "aa6da3023827703da02ecce3d70e55a16f6003b02560e69c5140012e36e5501e", "prediction": "19.1"}
+{"id": "search-07", "mode": "router", "call": "d1da21f957615fe995364a4e39a13f24144995e184256c86b17cdbc52748cfa2", "prediction": "21.1"}
+{"id": "search-07", "mode": "graph", "call": "d1da21f957615fe995364a4e39a13f24144995e184256c86b17cdbc52748cfa2", "prediction": "21.1"}
+{"id": "search-08", "mode": "bm25", "call": "e2c28cc7d9192f1cb03b014cb7ad44734c74bec65cc8b07ebf0a8ae59575ef92", "prediction": "25.1"}
+{"id": "search-08", "mode": "grams", "call": "323695b4a1215ec60a60e7ad3f7d1ac70f67d5759fc01b056fe671e907c2db56", "prediction": "25.1"}
+{"id": "search-08", "mode": "rrf", "call": "323695b4a1215ec60a60e7ad3f7d1ac70f67d5759fc01b056fe671e907c2db56", "prediction": "25.1"}
+{"id": "search-08", "mode": "router", "call": "93ce93de961e3bbe4747bdd8617c456c018002c285ffa3582237dcf180760aa2", "prediction": "26.4"}
+{"id": "search-08", "mode": "graph", "call": "93ce93de961e3bbe4747bdd8617c456c018002c285ffa3582237dcf180760aa2", "prediction": "26.4"}
+{"id": "search-09", "mode": "bm25", "call": "36dc81e051f544e70d5d1ffba859b7db6abb5f5207fa0dc4405f844a803832bd", "prediction": "26.4"}
+{"id": "search-09", "mode": "grams", "call": "36dc81e051f544e70d5d1ffba859b7db6abb5f5207fa0dc4405f844a803832bd", "prediction": "26.4"}
+{"id": "search-09", "mode": "rrf", "call": "36dc81e051f544e70d5d1ffba859b7db6abb5f5207fa0dc4405f844a803832bd", "prediction": "26.4"}
+{"id": "search-09", "mode": "router", "call": "edcf13ef8e95f4df6b5e13c4cd486a364d8f516fd01025201db1918cc004533c", "prediction": "26.4"}
+{"id": "search-09", "mode": "graph", "call": "edcf13ef8e95f4df6b5e13c4cd486a364d8f516fd01025201db1918cc004533c", "prediction": "26.4"}
+{"id": "search-10", "mode": "bm25", "call": "faa9dcf2c37af75b2ac30f2f1c359547de995e789334df6a0e0fafdf627717ba", "prediction": "27.2"}
+{"id": "search-10", "mode": "grams", "call": "a22e5408eee9a0e1de7a94bace79d127af984237af9560bb4debfaea734e991c", "prediction": "27.4"}
+{"id": "search-10", "mode": "rrf", "call": "8b3f9b3a7413adc17604a2fc93bdd8a6563ba1877413fbcddf391c5723902997", "prediction": "27.4"}
+{"id": "search-10", "mode": "router", "call": "8b3f9b3a7413adc17604a2fc93bdd8a6563ba1877413fbcddf391c5723902997", "prediction": "27.4"}
+{"id": "search-10", "mode": "graph", "call": "8b3f9b3a7413adc17604a2fc93bdd8a6563ba1877413fbcddf391c5723902997", "prediction": "27.4"}
+{"id": "search-11", "mode": "bm25", "call": "290083a005ba2c7167f82cedae1d6eb375b51a6720145f68edf1b2314847c39d", "prediction": "29.5"}
+{"id": "search-11", "mode": "grams", "call": "7f54a411005973b103b4fbced28f09501522ea8a63082b47c96f8d3917772010", "prediction": "29.5"}
+{"id": "search-11", "mode": "rrf", "call": "290083a005ba2c7167f82cedae1d6eb375b51a6720145f68edf1b2314847c39d", "prediction": "29.5"}
+{"id": "search-11", "mode": "router", "call": "15d3594fd9725644ba1cf430faf3b01037a3b2df1df238fdc7d7e5ca732f0d70", "prediction": "29.5"}
+{"id": "search-11", "mode": "graph", "call": "15d3594fd9725644ba1cf430faf3b01037a3b2df1df238fdc7d7e5ca732f0d70", "prediction": "29.5"}
+{"id": "search-12", "mode": "bm25", "call": "08c05bdd2d0f3695df8c9e925f172f913605801de91d849fda53f193ac35f19b", "prediction": "30.3"}
+{"id": "search-12", "mode": "grams", "call": "c1a305ee4c4a65ae29e3f4a33dbf80c56f84994ff2917ce49c22697818b333a9", "prediction": "30.3"}
+{"id": "search-12", "mode": "rrf", "call": "75fb1ea6cdb915f7766246defd196140b0ba05f83daaba59bd1dc56b14f0c7c9", "prediction": "30.3"}
+{"id": "search-12", "mode": "router", "call": "c1a305ee4c4a65ae29e3f4a33dbf80c56f84994ff2917ce49c22697818b333a9", "prediction": "30.3"}
+{"id": "search-12", "mode": "graph", "call": "5b9b3c4c0c67ddfcc60d8a39711d51d580e0edcc9454536a95c26aa08d810aaa", "prediction": "30.1"}
+{"id": "tools-01", "mode": "bm25", "call": "ec071c0b0ea1c7fe5be644d03f727e2924d1341bf2246aba20157e0e92a2be87", "prediction": "pg_dump"}
+{"id": "tools-01", "mode": "grams", "call": "b55bdcb7f07d5301d83b602da5430274e2bbc5c7c353a280c2dd681c646615ca", "prediction": "pg_dump"}
+{"id": "tools-01", "mode": "rrf", "call": "ec071c0b0ea1c7fe5be644d03f727e2924d1341bf2246aba20157e0e92a2be87", "prediction": "pg_dump"}
+{"id": "tools-01", "mode": "router", "call": "b55bdcb7f07d5301d83b602da5430274e2bbc5c7c353a280c2dd681c646615ca", "prediction": "pg_dump"}
+{"id": "tools-01", "mode": "graph", "call": "b55bdcb7f07d5301d83b602da5430274e2bbc5c7c353a280c2dd681c646615ca", "prediction": "pg_dump"}
+{"id": "tools-02", "mode": "bm25", "call": "4849421477121428c8641cc35a143efaa3ec6b5a64ce9c8a3fd19eda9d4b8d02", "prediction": "pg_dumpall"}
+{"id": "tools-02", "mode": "grams", "call": "db245bc2daf275122be36319dbf662c73c6328572cc14b4dd64ead8ac5a6c3ca", "prediction": "pg_dumpall"}
+{"id": "tools-02", "mode": "rrf", "call": "645be5270321ae1250d49b94a8104aed59fe5762c15d43b2cc3a78be0cc9b2da", "prediction": "pg_dumpall"}
+{"id": "tools-02", "mode": "router", "call": "19280a4daf853d0e75166ded4e4a9f888cf0ae8a475a38cfac81fa16f58c3633", "prediction": "pg_dumpall"}
+{"id": "tools-02", "mode": "graph", "call": "10d672e35c7637dee1dca416fef5642a4b55fe6ebda2242fd9543694edfd5ddb", "prediction": "pg_dumpall"}
+{"id": "tools-03", "mode": "bm25", "call": "3d52f2f802290b95a2d4680d171ede97522ad1ef56533ad648e8b88bacfbd516", "prediction": "pg_restore"}
+{"id": "tools-03", "mode": "grams", "call": "a01fe68870409bfafe0559648c6d9a331fa531a770d5073fab67d3e1cb16d6b2", "prediction": "pg_restore"}
+{"id": "tools-03", "mode": "rrf", "call": "3d52f2f802290b95a2d4680d171ede97522ad1ef56533ad648e8b88bacfbd516", "prediction": "pg_restore"}
+{"id": "tools-03", "mode": "router", "call": "0bfa69d4bd3544508281659748534487fef9be7ed8e830d52a7c0a29fad985c9", "prediction": "pg_restore"}
+{"id": "tools-03", "mode": "graph", "call": "0bfa69d4bd3544508281659748534487fef9be7ed8e830d52a7c0a29fad985c9", "prediction": "pg_restore"}
+{"id": "tools-04", "mode": "bm25", "call": "6aee3e40298dda3252136a418b901472b55cc42505e2d61a26532213eab3313b", "prediction": "pg_isready"}
+{"id": "tools-04", "mode": "grams", "call": "fffcdf3a7a1e5b38f24b9c0bf10cd552244eba02459d3e58683131473eab087f", "prediction": "pg_isready"}
+{"id": "tools-04", "mode": "rrf", "call": "fffcdf3a7a1e5b38f24b9c0bf10cd552244eba02459d3e58683131473eab087f", "prediction": "pg_isready"}
+{"id": "tools-04", "mode": "router", "call": "fffcdf3a7a1e5b38f24b9c0bf10cd552244eba02459d3e58683131473eab087f", "prediction": "pg_isready"}
+{"id": "tools-04", "mode": "graph", "call": "fffcdf3a7a1e5b38f24b9c0bf10cd552244eba02459d3e58683131473eab087f", "prediction": "pg_isready"}
+{"id": "tools-05", "mode": "bm25", "call": "f9b50b817c0b5b3f9359aa6bf41ad95e039b3ee180778da432c3b2f14347d9e8", "prediction": "pg_basebackup"}
+{"id": "tools-05", "mode": "grams", "call": "5e6af2239692fa65a13a24eb8bf616ab613f69b21d2f643a668be29e00a07a19", "prediction": "pg_basebackup"}
+{"id": "tools-05", "mode": "rrf", "call": "f9b50b817c0b5b3f9359aa6bf41ad95e039b3ee180778da432c3b2f14347d9e8", "prediction": "pg_basebackup"}
+{"id": "tools-05", "mode": "router", "call": "5e6af2239692fa65a13a24eb8bf616ab613f69b21d2f643a668be29e00a07a19", "prediction": "pg_basebackup"}
+{"id": "tools-05", "mode": "graph", "call": "5e6af2239692fa65a13a24eb8bf616ab613f69b21d2f643a668be29e00a07a19", "prediction": "pg_basebackup"}
+{"id": "tools-06", "mode": "bm25", "call": "cdc7212a0ec52862f5c5327786267da904c809c7b0e554c33e6b25b10b112b61", "prediction": "pg_verifybackup"}
+{"id": "tools-06", "mode": "grams", "call": "988142a589b791ff856e1550ca3dfd4c47b0d0bfff8234ce088c67d4f6d89795", "prediction": "pg_verifybackup"}
+{"id": "tools-06", "mode": "rrf", "call": "bc8d5f57f67c640064269a62f229701e9e4bd7de3fb94c263a2075e4be3c6477", "prediction": "pg_verifybackup"}
+{"id": "tools-06", "mode": "router", "call": "988142a589b791ff856e1550ca3dfd4c47b0d0bfff8234ce088c67d4f6d89795", "prediction": "pg_verifybackup"}
+{"id": "tools-06", "mode": "graph", "call": "988142a589b791ff856e1550ca3dfd4c47b0d0bfff8234ce088c67d4f6d89795", "prediction": "pg_verifybackup"}
+{"id": "tools-07", "mode": "bm25", "call": "9c065661e679f14590e54f0e8de2a6cb08f20879b2dbf8c9617e581fa060c0bb", "prediction": "pgbench"}
+{"id": "tools-07", "mode": "grams", "call": "c895e80c29ef3bc75d73ab10fd7c488fe2438e3274137f56d8730987ecdfbe2d", "prediction": "pgbench"}
+{"id": "tools-07", "mode": "rrf", "call": "d21d9591a5450f7032cdb7e3d88dd2645221a5f90c52db71b3a51e9376973812", "prediction": "pgbench"}
+{"id": "tools-07", "mode": "router", "call": "d21d9591a5450f7032cdb7e3d88dd2645221a5f90c52db71b3a51e9376973812", "prediction": "pgbench"}
+{"id": "tools-07", "mode": "graph", "call": "647dc2595f57a11c6350264e55e1fe60d59b6a3f82c2930460197d33dd435f72", "prediction": "pgbench"}
+{"id": "tools-08", "mode": "bm25", "call": "e2e24d363f0578893452c041a3a3b41cc9797fcd7d1bdbce357131ffd92c4750", "prediction": "reindexdb"}
+{"id": "tools-08", "mode": "grams", "call": "e2e24d363f0578893452c041a3a3b41cc9797fcd7d1bdbce357131ffd92c4750", "prediction": "reindexdb"}
+{"id": "tools-08", "mode": "rrf", "call": "e2e24d363f0578893452c041a3a3b41cc9797fcd7d1bdbce357131ffd92c4750", "prediction": "reindexdb"}
+{"id": "tools-08", "mode": "router", "call": "5fae7e224d69df42b7cb9b2b9109b42148f425a140a54f0aed27896c6b4876f4", "prediction": "reindexdb"}
+{"id": "tools-08", "mode": "graph", "call": "5fae7e224d69df42b7cb9b2b9109b42148f425a140a54f0aed27896c6b4876f4", "prediction": "reindexdb"}
+{"id": "tools-09", "mode": "bm25", "call": "ad94d35e18a60c91332f844f9cba18853638c505a450a220bd871d3c614d3aee", "prediction": "initdb"}
+{"id": "tools-09", "mode": "grams", "call": "d171358d267b9b97c6362023e49433ee5df714a7836acdc16975c8565771b797", "prediction": "initdb"}
+{"id": "tools-09", "mode": "rrf", "call": "6cc220418f7774de2912557758176ed63d66440f86dbdae11c14cf3aaf6123e1", "prediction": "initdb"}
+{"id": "tools-09", "mode": "router", "call": "d171358d267b9b97c6362023e49433ee5df714a7836acdc16975c8565771b797", "prediction": "initdb"}
+{"id": "tools-09", "mode": "graph", "call": "d171358d267b9b97c6362023e49433ee5df714a7836acdc16975c8565771b797", "prediction": "initdb"}
+{"id": "tools-10", "mode": "bm25", "call": "628c5a2ba17c6474842e0df7136790e3b9ac398e620f4cff8ddc2a0673bd5ae7", "prediction": "pg_checksums"}
+{"id": "tools-10", "mode": "grams", "call": "508d9b1fa8d4a238b4908cf447310ee90dd909923759b59ae06b34592f33a610", "prediction": "pg_checksums"}
+{"id": "tools-10", "mode": "rrf", "call": "628c5a2ba17c6474842e0df7136790e3b9ac398e620f4cff8ddc2a0673bd5ae7", "prediction": "pg_checksums"}
+{"id": "tools-10", "mode": "router", "call": "508d9b1fa8d4a238b4908cf447310ee90dd909923759b59ae06b34592f33a610", "prediction": "pg_checksums"}
+{"id": "tools-10", "mode": "graph", "call": "508d9b1fa8d4a238b4908cf447310ee90dd909923759b59ae06b34592f33a610", "prediction": "pg_checksums"}
+{"id": "tools-11", "mode": "bm25", "call": "f7ef318f18c67eb54f9416b719d0aaffe3500344904a1febe11f27a0f68ccd00", "prediction": "reindexdb"}
+{"id": "tools-11", "mode": "grams", "call": "9f039363bdf02f3f2406bd8cb3eaf4bebb33c770d09a32305ab76856454c5464", "prediction": "reindexdb"}
+{"id": "tools-11", "mode": "rrf", "call": "9e14b514072b3f1a2cfdb024748f3f549e00d1a482f3aeca5c610b87fc7150ed", "prediction": "reindexdb"}
+{"id": "tools-11", "mode": "router", "call": "9f039363bdf02f3f2406bd8cb3eaf4bebb33c770d09a32305ab76856454c5464", "prediction": "reindexdb"}
+{"id": "tools-11", "mode": "graph", "call": "9f039363bdf02f3f2406bd8cb3eaf4bebb33c770d09a32305ab76856454c5464", "prediction": "reindexdb"}
+{"id": "tools-12", "mode": "bm25", "call": "300df50dd8d8f209435d4000931f4b32794533d8325d686f37759567cf63ec03", "prediction": "pg_combinebackup"}
+{"id": "tools-12", "mode": "grams", "call": "1c3c0d1c58bf92160a2e2f8ebd567471ab07867a82667208c43baecad4a1492f", "prediction": "pg_combinebackup"}
+{"id": "tools-12", "mode": "rrf", "call": "300df50dd8d8f209435d4000931f4b32794533d8325d686f37759567cf63ec03", "prediction": "pg_combinebackup"}
+{"id": "tools-12", "mode": "router", "call": "1c3c0d1c58bf92160a2e2f8ebd567471ab07867a82667208c43baecad4a1492f", "prediction": "pg_combinebackup"}
+{"id": "tools-12", "mode": "graph", "call": "1c3c0d1c58bf92160a2e2f8ebd567471ab07867a82667208c43baecad4a1492f", "prediction": "pg_combinebackup"}

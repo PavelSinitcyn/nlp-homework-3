@@ -11,7 +11,8 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel,Field
 from engine import Index,ROOT,MODES,evidence,render,words
-from local_llm import request,serve,SERVER
+from local_llm import request,serve,SERVER,choose,samples
+from evaluate import compact
 from stats import score
 from dialogue import refine
 
@@ -57,7 +58,7 @@ def respond(q,mode):
     sources=[]
     for d in used+hits:
         if not any(x['page']==d.page and x['title']==d.title for x in sources):
-            sources.append(dict(title=d.title,page=d.page,end=d.end or d.page,
+            sources.append(dict(key=d.key,title=d.title,page=d.page,end=d.end or d.page,
                             text=d.text[:1450],kind=d.kind,used=d in used))
     return dict(mode=mode,answer=text,refused=bool(reason),sources=sources[:5],
                 ms=round((time.perf_counter()-t)*1000,1))
@@ -89,6 +90,28 @@ def explain(a:Ask):
     if not draft or re.match(r'^(?:нет данных|недостаточно данных)\b',draft,re.I):
         draft='Модель не смогла уточнить ответ. Выдержка из документации ниже.\n'+result['answer']
     return dict(text=draft,cut=out.get('stopped_limit',False))
+
+
+class Replay(BaseModel):
+    id:str=Field(max_length=32)
+    mode:str=Field(max_length=16)
+
+
+@app.post('/api/replay')
+def replay(a:Replay):
+    """Run Qwen on a benchmark item without a prior or cached prediction."""
+    if a.mode not in MODES and a.mode!='qwen':
+        raise HTTPException(400,'Выберите метод поиска или Qwen без поиска')
+    item=next((x for x in samples() if x['id']==a.id),None)
+    if not item:raise HTTPException(404,'Задание не найдено')
+    if not info()['model']:raise HTTPException(503,'Выполните python setup_models.py')
+    query=item['question']
+    context=''
+    if a.mode in MODES:
+        context,_=compact(query,*evidence(app.state.index,query,a.mode,settings()))
+    with model_lock,serve('qwen',18984):
+        choice=choose(dict(question=query,options=item['options']),context,port=18984)
+    return dict(prediction=choice,correct=choice==item['answer'],context=context)
 
 
 @app.get('/api/benchmark')

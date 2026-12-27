@@ -1,4 +1,162 @@
 {
+  "extra": {
+    "answers": {
+      "bm25": {
+        "acc": {
+          "facts": 9,
+          "search": 2,
+          "refusal": 12,
+          "tools": 0,
+          "pairs": 3
+        },
+        "total": 26
+      },
+      "grams": {
+        "acc": {
+          "facts": 8,
+          "search": 0,
+          "refusal": 12,
+          "tools": 8,
+          "pairs": 4
+        },
+        "total": 32
+      },
+      "rrf": {
+        "acc": {
+          "facts": 11,
+          "search": 2,
+          "refusal": 12,
+          "tools": 1,
+          "pairs": 6
+        },
+        "total": 32
+      },
+      "router": {
+        "acc": {
+          "facts": 12,
+          "search": 11,
+          "refusal": 12,
+          "tools": 7,
+          "pairs": 12
+        },
+        "total": 54
+      },
+      "graph": {
+        "acc": {
+          "facts": 12,
+          "search": 12,
+          "refusal": 12,
+          "tools": 7,
+          "pairs": 12
+        },
+        "total": 55
+      }
+    },
+    "neutral": {
+      "bm25": {
+        "acc": {
+          "facts": 4,
+          "search": 2,
+          "refusal": 3,
+          "tools": 5,
+          "pairs": 2
+        },
+        "total": 16
+      },
+      "grams": {
+        "acc": {
+          "facts": 4,
+          "search": 2,
+          "refusal": 3,
+          "tools": 5,
+          "pairs": 2
+        },
+        "total": 16
+      },
+      "rrf": {
+        "acc": {
+          "facts": 4,
+          "search": 2,
+          "refusal": 3,
+          "tools": 5,
+          "pairs": 2
+        },
+        "total": 16
+      },
+      "router": {
+        "acc": {
+          "facts": 4,
+          "search": 2,
+          "refusal": 3,
+          "tools": 5,
+          "pairs": 2
+        },
+        "total": 16
+      },
+      "graph": {
+        "acc": {
+          "facts": 4,
+          "search": 2,
+          "refusal": 3,
+          "tools": 5,
+          "pairs": 2
+        },
+        "total": 16
+      }
+    },
+    "qwen_rag": {
+      "bm25": {
+        "acc": {
+          "facts": 5,
+          "search": 2,
+          "refusal": 7,
+          "tools": 11,
+          "pairs": 4
+        },
+        "total": 29
+      },
+      "grams": {
+        "acc": {
+          "facts": 6,
+          "search": 3,
+          "refusal": 7,
+          "tools": 11,
+          "pairs": 3
+        },
+        "total": 30
+      },
+      "rrf": {
+        "acc": {
+          "facts": 5,
+          "search": 3,
+          "refusal": 7,
+          "tools": 11,
+          "pairs": 4
+        },
+        "total": 30
+      },
+      "router": {
+        "acc": {
+          "facts": 6,
+          "search": 3,
+          "refusal": 7,
+          "tools": 11,
+          "pairs": 3
+        },
+        "total": 30
+      },
+      "graph": {
+        "acc": {
+          "facts": 6,
+          "search": 3,
+          "refusal": 7,
+          "tools": 11,
+          "pairs": 3
+        },
+        "total": 30
+      }
+    }
+  },
   "systems": {
     "smol": "SmolLM2 · 135M",
     "qwen": "Qwen2.5 · 0.5B",

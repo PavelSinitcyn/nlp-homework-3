@@ -49,7 +49,23 @@ def score():
         table[system]=dict(acc={k:correct[k] for k in LABELS},total=sum(correct.values()),
             false=false,mrr=round(mean(mrr),4) if mrr else None,hit=sum(hit) if hit else None,
             both=sum(pair) if pair else None)
-    return dict(systems=SYSTEMS,labels=LABELS,table=table,details=details,
+    extra={}
+    entries={(d['system'],d['id']):d for d in details if d['system'] in MODES}
+    for name in ('answers','neutral','qwen_rag'):
+        if not (OUT/(name+'.jsonl')).exists():continue
+        rows=read(name)
+        assert len(rows)==len(entries) and {(r['mode'],r['id']) for r in rows}==set(entries)
+        counts={m:Counter() for m in MODES}
+        for row in rows:
+            d=entries[row['mode'],row['id']]
+            if name!='answers':
+                assert row['prediction'] in d['options']
+                row['passed']=row['prediction']==d['answer']
+            d[name]=row
+            counts[row['mode']][row['id'].split('-')[0]]+=int(row['passed'])
+        extra[name]={m:dict(acc={k:c[k] for k in LABELS},total=sum(c.values()))
+                     for m,c in counts.items()}
+    return dict(extra=extra,systems=SYSTEMS,labels=LABELS,table=table,details=details,
                 tuning=json.loads((OUT/'tuning.json').read_text()))
 
 
